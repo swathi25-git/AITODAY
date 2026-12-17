@@ -1,21 +1,129 @@
 [
     {
+        "id": "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
+        "category": "Artificial Intelligence",
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+        "collected_at": "2026-12-17T10:19:44.398883+00:00"
+    },
+    {
+        "id": "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf",
+        "category": "Artificial Intelligence",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+        "collected_at": "2026-12-17T10:19:44.398898+00:00"
+    },
+    {
+        "id": "7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
+        "category": "Artificial Intelligence",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+        "collected_at": "2026-12-17T10:19:44.398904+00:00"
+    },
+    {
+        "id": "3c21eefd68205009f49cf14dfea544f5a73b906959f1c7115c0f7da2f3e7e197",
+        "category": "Artificial Intelligence",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+        "collected_at": "2026-12-17T10:19:44.398910+00:00"
+    },
+    {
+        "id": "fbae1bb278ce51c48b0b81267f21438f7cd2ac943af1891ea600c9464877e117",
+        "category": "Artificial Intelligence",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "published": "Wed, 16 Dec 2026 20:48:54 +0000",
+        "collected_at": "2026-12-17T10:19:44.398915+00:00"
+    },
+    {
+        "id": "021ea967d0cb623ba3a45ea19987ad1305989a3bab109bb98f1274817c3135fc",
+        "category": "Artificial Intelligence",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "published": "Wed, 16 Dec 2026 20:40:00 +0000",
+        "collected_at": "2026-12-17T10:19:44.398920+00:00"
+    },
+    {
+        "id": "0ad3c50397eced3159720662e4c133dd74079bc22da2f6ba5b54efb90bc6db79",
+        "category": "Artificial Intelligence",
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "published": "Wed, 16 Dec 2026 20:38:07 +0000",
+        "collected_at": "2026-12-17T10:19:44.398925+00:00"
+    },
+    {
+        "id": "c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493",
+        "category": "Artificial Intelligence",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+        "collected_at": "2026-12-17T10:19:44.398935+00:00"
+    },
+    {
+        "id": "cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb",
+        "category": "Artificial Intelligence",
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+        "collected_at": "2026-12-17T10:19:44.398940+00:00"
+    },
+    {
+        "id": "ea8eb6cc78eee08274dfeaea27d00c7f9aac08218c7c7dc33382d80c1194e74d",
+        "category": "Artificial Intelligence",
+        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+        "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "published": "Wed, 16 Dec 2026 17:39:53 +0000",
+        "collected_at": "2026-12-17T10:19:44.398946+00:00"
+    },
+    {
+        "id": "1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae",
+        "category": "Artificial Intelligence",
+        "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+        "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "published": "Wed, 16 Dec 2026 15:54:58 +0000",
+        "collected_at": "2026-12-17T10:19:44.398950+00:00"
+    },
+    {
+        "id": "d03961aee73e1cc716d3bb4a270bfcdb6faef5b764720ddf38b96ac10061a45a",
+        "category": "Artificial Intelligence",
+        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+        "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+        "published": "Wed, 16 Dec 2026 15:34:04 +0000",
+        "collected_at": "2026-12-17T10:19:44.398955+00:00"
+    },
+    {
         "id": "22171ce007e44ec9c3289c7c057c4c79f198425347360408dab18f7ccba1668b",
         "category": "Artificial Intelligence",
         "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
         "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
         "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
         "published": "Wed, 16 Dec 2026 14:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.257903+00:00"
+        "collected_at": "2026-12-17T10:19:44.398960+00:00"
     },
     {
         "id": "559b11a7864c08811fde41e65706795e7215b25aa56d1cee79cca04b36df6da1",
         "category": "Artificial Intelligence",
         "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "summary": "Muse app will be available only on iOS in India at launch",
+        "summary": "The Muse app will be available only on iOS in India at launch.",
         "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
         "published": "Wed, 16 Dec 2026 03:42:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.257920+00:00"
+        "collected_at": "2026-12-17T10:19:44.398964+00:00"
     },
     {
         "id": "210921403214c304211690420adda20d180ce86efd664a3cf4d14fd2d6951666",
@@ -24,115 +132,16 @@
         "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
         "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
         "published": "Tue, 15 Dec 2026 23:48:41 +0000",
-        "collected_at": "2026-12-16T14:44:08.257924+00:00"
+        "collected_at": "2026-12-17T10:19:44.398969+00:00"
     },
     {
-        "id": "806193fe1593be8790f2c270d65d8a55deb3dcfeace3996600502072face6007",
+        "id": "ae3d9de5f0b57572b28fbd1614ae14076c42969bec3a07103e7601b376d4b378",
         "category": "Artificial Intelligence",
-        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-        "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-        "published": "Tue, 15 Dec 2026 23:35:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.257927+00:00"
-    },
-    {
-        "id": "eecd25eb3c4af6173ab908b2a8ed28485b32a973962e2a0ccc45899adcfe40bf",
-        "category": "Artificial Intelligence",
-        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-        "published": "Tue, 15 Dec 2026 21:34:10 +0000",
-        "collected_at": "2026-12-16T14:44:08.257931+00:00"
-    },
-    {
-        "id": "efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
-        "category": "Artificial Intelligence",
-        "title": "A new kind of cyberattack is targeting coding agents",
-        "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-        "published": "Tue, 15 Dec 2026 20:49:47 +0000",
-        "collected_at": "2026-12-16T14:44:08.257933+00:00"
-    },
-    {
-        "id": "520da783f1f02bbdf6408f57be2bed80b5a959a81b780452ff306c16938f16cc",
-        "category": "Artificial Intelligence",
-        "title": "Will a cuter robot get physical AI into homes faster?",
-        "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-        "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-        "published": "Tue, 15 Dec 2026 20:28:45 +0000",
-        "collected_at": "2026-12-16T14:44:08.257936+00:00"
-    },
-    {
-        "id": "e21ede455f0f09f137c028ed44c60a58e9f48406b51756adbd4d1e4eb0ffab80",
-        "category": "Artificial Intelligence",
-        "title": "AI agents are running into a busywork problem",
-        "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-        "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-        "published": "Tue, 15 Dec 2026 19:48:51 +0000",
-        "collected_at": "2026-12-16T14:44:08.257943+00:00"
-    },
-    {
-        "id": "6043eb3673f217d2459262d5eb7ac52107c400f98263e623de128af24da31324",
-        "category": "Artificial Intelligence",
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "published": "Tue, 15 Dec 2026 15:11:14 +0000",
-        "collected_at": "2026-12-16T14:44:08.257946+00:00"
-    },
-    {
-        "id": "8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
-        "category": "Artificial Intelligence",
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-        "published": "Tue, 15 Dec 2026 14:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.257949+00:00"
-    },
-    {
-        "id": "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
-        "category": "Artificial Intelligence",
-        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-        "published": "Tue, 15 Dec 2026 12:41:58 +0000",
-        "collected_at": "2026-12-16T14:44:08.257952+00:00"
-    },
-    {
-        "id": "b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
-        "category": "Artificial Intelligence",
-        "title": "Claude now lets you create widgets on iOS and Android",
-        "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-        "published": "Tue, 15 Dec 2026 12:24:20 +0000",
-        "collected_at": "2026-12-16T14:44:08.257954+00:00"
-    },
-    {
-        "id": "49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
-        "category": "Artificial Intelligence",
-        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-        "published": "Tue, 15 Dec 2026 12:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.257957+00:00"
-    },
-    {
-        "id": "c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c",
-        "category": "Artificial Intelligence",
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-        "published": "Tue, 15 Dec 2026 00:46:47 +0000",
-        "collected_at": "2026-12-16T14:44:08.257960+00:00"
-    },
-    {
-        "id": "e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
-        "category": "Artificial Intelligence",
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "summary": "Perplexity's pivot to enterprise AI is working.",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "published": "Mon, 14 Dec 2026 20:41:52 +0000",
-        "collected_at": "2026-12-16T14:44:08.257962+00:00"
+        "title": "These 10 charts show what changed in AI in 2026",
+        "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "published": "Thu, 17 Dec 2026 09:40:09 +0000",
+        "collected_at": "2026-12-17T10:19:44.473444+00:00"
     },
     {
         "id": "ea44013a5cdd9039471e4605ef783ae5147d346dcead2975da5233417e221318",
@@ -141,7 +150,7 @@
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
         "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
         "published": "Wed, 16 Dec 2026 14:10:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372590+00:00"
+        "collected_at": "2026-12-17T10:19:44.473454+00:00"
     },
     {
         "id": "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
@@ -150,7 +159,7 @@
         "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
         "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
         "published": "Wed, 16 Dec 2026 14:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372614+00:00"
+        "collected_at": "2026-12-17T10:19:44.473460+00:00"
     },
     {
         "id": "c53bd663f882149e5ced2f26ffbf92e8dda6202de64dc2a07f884738509b4be9",
@@ -159,7 +168,7 @@
         "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
         "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
         "published": "Wed, 16 Dec 2026 13:30:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372618+00:00"
+        "collected_at": "2026-12-17T10:19:44.473466+00:00"
     },
     {
         "id": "b252a38a2ae5174ed055770171351cc466c7062cbb78c2fe5a0c505461edf15a",
@@ -168,7 +177,7 @@
         "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
         "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
         "published": "Wed, 16 Dec 2026 13:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372623+00:00"
+        "collected_at": "2026-12-17T10:19:44.473471+00:00"
     },
     {
         "id": "7368f3e3be9959c53cd09acff9e02fbac94d0cd31afad5be299f28112b1840f9",
@@ -177,7 +186,7 @@
         "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
         "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
         "published": "Wed, 16 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372626+00:00"
+        "collected_at": "2026-12-17T10:19:44.473476+00:00"
     },
     {
         "id": "9e10593572c267f35dd4072165e812b126d566b9163059f99cfd02467bf15db3",
@@ -186,7 +195,7 @@
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
         "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
         "published": "Tue, 15 Dec 2026 13:10:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372629+00:00"
+        "collected_at": "2026-12-17T10:19:44.473480+00:00"
     },
     {
         "id": "47e14c38dd52abbe647223c2e14ad2f779cf108e0282ca8a93af89b067fda0b9",
@@ -195,7 +204,7 @@
         "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
         "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "published": "Tue, 15 Dec 2026 08:24:23 +0000",
-        "collected_at": "2026-12-16T14:44:08.372632+00:00"
+        "collected_at": "2026-12-17T10:19:44.473484+00:00"
     },
     {
         "id": "13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
@@ -204,7 +213,7 @@
         "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
         "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "published": "Mon, 14 Dec 2026 18:07:49 +0000",
-        "collected_at": "2026-12-16T14:44:08.372634+00:00"
+        "collected_at": "2026-12-17T10:19:44.473489+00:00"
     },
     {
         "id": "0ff723055c28133ba347c7bcc79ac61f419e19d8bad84528d7cfd69bb7cf2cd0",
@@ -213,25 +222,115 @@
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
         "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
         "published": "Mon, 14 Dec 2026 13:10:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372637+00:00"
+        "collected_at": "2026-12-17T10:19:44.473493+00:00"
     },
     {
-        "id": "833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
-        "category": "Artificial Intelligence",
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-        "published": "Mon, 14 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.372639+00:00"
+        "id": "13ec58c57b993e675803ea8ea337b86e0127347b7b35e799ea236a3f429357f6",
+        "category": "Cybersecurity",
+        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+        "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+        "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+        "collected_at": "2026-12-17T10:19:44.607518+00:00"
+    },
+    {
+        "id": "ed76fc4433e88c586523090bb2e606a76421c6bd79cd44e50eaeff9fd6c22091",
+        "category": "Cybersecurity",
+        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+        "collected_at": "2026-12-17T10:19:44.607529+00:00"
+    },
+    {
+        "id": "a6e45c30f29014203a9ae9c6e8238c07d4a5ba7d8738e5812aa6aeee7079ef44",
+        "category": "Cybersecurity",
+        "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+        "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+        "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+        "collected_at": "2026-12-17T10:19:44.607534+00:00"
+    },
+    {
+        "id": "02cc7869213cb1c6ac2ed249792e3274003b2fd3e0a92163a395f4b0f29d181c",
+        "category": "Cybersecurity",
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+        "collected_at": "2026-12-17T10:19:44.607539+00:00"
+    },
+    {
+        "id": "708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5",
+        "category": "Cybersecurity",
+        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+        "collected_at": "2026-12-17T10:19:44.607543+00:00"
+    },
+    {
+        "id": "3f6148b68b3bf0a628ff4051710ef89f2f7196b458085a40a1516d01e57d420f",
+        "category": "Cybersecurity",
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+        "collected_at": "2026-12-17T10:19:44.607547+00:00"
+    },
+    {
+        "id": "9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6",
+        "category": "Cybersecurity",
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+        "collected_at": "2026-12-17T10:19:44.607552+00:00"
+    },
+    {
+        "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
+        "category": "Cybersecurity",
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+        "collected_at": "2026-12-17T10:19:44.607557+00:00"
+    },
+    {
+        "id": "a55e01e3a2a41ea8a86e6d4dea3b834bdb703c208eaa26275333b0f046ff60ba",
+        "category": "Cybersecurity",
+        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+        "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+        "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+        "collected_at": "2026-12-17T10:19:44.607566+00:00"
+    },
+    {
+        "id": "af2ba41796a2337980b53ee640b6c4b80c0927a1b20534fb95c2400d2e3d1e96",
+        "category": "Cybersecurity",
+        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+        "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+        "collected_at": "2026-12-17T10:19:44.607571+00:00"
+    },
+    {
+        "id": "2d18873c0a8c1d40c6cdd42829a63a0b6a0c9007f47c9c4521c97ce4f7530539",
+        "category": "Cybersecurity",
+        "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+        "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+        "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+        "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+        "collected_at": "2026-12-17T10:19:44.607575+00:00"
     },
     {
         "id": "25fccf9df3fabbff63b66e4a3c6b770b59f1236be2b99f50f873d6c73f148dd1",
         "category": "Cybersecurity",
         "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
         "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
         "published": "Wed, 16 Dec 2026 18:24:08 +0530",
-        "collected_at": "2026-12-16T14:44:08.621077+00:00"
+        "collected_at": "2026-12-17T10:19:44.607579+00:00"
     },
     {
         "id": "1d7447936065563ee7532d4c21d76d0cc0b30075ae34c9c1891568bc5b316a24",
@@ -240,7 +339,7 @@
         "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
         "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
         "published": "Wed, 16 Dec 2026 17:16:04 +0530",
-        "collected_at": "2026-12-16T14:44:08.621090+00:00"
+        "collected_at": "2026-12-17T10:19:44.607583+00:00"
     },
     {
         "id": "060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39",
@@ -249,7 +348,7 @@
         "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
         "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
         "published": "Wed, 16 Dec 2026 16:54:34 +0530",
-        "collected_at": "2026-12-16T14:44:08.621093+00:00"
+        "collected_at": "2026-12-17T10:19:44.607588+00:00"
     },
     {
         "id": "f6332e48a957833fcd09f88e2d304ee882636fb3826f091334f005e1f3f5a19d",
@@ -258,106 +357,106 @@
         "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.\n\n\"SAP NetWeaver AS ABAP and ABAP",
         "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
         "published": "Wed, 16 Dec 2026 15:54:02 +0530",
-        "collected_at": "2026-12-16T14:44:08.621096+00:00"
+        "collected_at": "2026-12-17T10:19:44.607592+00:00"
     },
     {
-        "id": "a2a123c48734bd400dfefec930629dd936dbe2ead5d8667e97a92207dbf5ae7a",
+        "id": "e49371dcb3dae8baca5b52ca22287321512815d2bfc803edfd21ce4dd6b83f48",
         "category": "Cybersecurity",
-        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-        "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-        "published": "Wed, 16 Dec 2026 12:44:09 +0530",
-        "collected_at": "2026-12-16T14:44:08.621099+00:00"
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "collected_at": "2026-12-17T10:19:44.661618+00:00"
     },
     {
-        "id": "c4289faf79d0891595cfa810b7ba0fc43917ba4470b65aff383622ad2e98484a",
+        "id": "9fa8a75a384ef94d8e8a896a5d4244fca48fc29bd1a4423b74e022cf53220770",
         "category": "Cybersecurity",
-        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-        "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".\n\nIt lives in XML DB, a built-in part of the database that handles web requests and",
-        "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-        "published": "Wed, 16 Dec 2026 11:56:32 +0530",
-        "collected_at": "2026-12-16T14:44:08.621101+00:00"
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "published": "Wed, 16 Dec 2026 20:34:34 -0500",
+        "collected_at": "2026-12-17T10:19:44.661629+00:00"
     },
     {
-        "id": "60487b18e11911780741e89bcf44b5e66b7a6aea70e14b4851a5eb49dde49c3d",
+        "id": "a054b7191c8600683eac88ee282a0bb098242cbef80e3b49f11e29c6d6e18cdf",
         "category": "Cybersecurity",
-        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-        "published": "Wed, 16 Dec 2026 11:16:48 +0530",
-        "collected_at": "2026-12-16T14:44:08.621104+00:00"
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "published": "Wed, 16 Dec 2026 17:32:21 -0500",
+        "collected_at": "2026-12-17T10:19:44.661635+00:00"
     },
     {
-        "id": "4697d64897f313bef5b501c9340fe28b53900dfd68bb47c215028526c23be64c",
+        "id": "1e64354fdf3d7ace9931077291fccdf7672acfa2b9bf02cab1f047f97d160a26",
         "category": "Cybersecurity",
-        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-        "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-        "published": "Tue, 15 Dec 2026 21:52:43 +0530",
-        "collected_at": "2026-12-16T14:44:08.621106+00:00"
+        "title": "Hostelworld data breach exposes guest bookings, contact details",
+        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "published": "Wed, 16 Dec 2026 16:37:40 -0500",
+        "collected_at": "2026-12-17T10:19:44.661639+00:00"
     },
     {
-        "id": "53894a3d6465ef2930269f9906e2c63b109f4450927eb5f4ce74ef57e1afbf56",
+        "id": "af70d9bd71e2e700b0c4e263893d2d441aac6b7bdeb1c436fdf898850dc0813a",
         "category": "Cybersecurity",
-        "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-        "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-        "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-        "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-        "collected_at": "2026-12-16T14:44:08.621111+00:00"
+        "title": "Resy dining reservation service taken offline after security incident",
+        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "published": "Wed, 16 Dec 2026 15:46:03 -0500",
+        "collected_at": "2026-12-17T10:19:44.661644+00:00"
     },
     {
-        "id": "d4fc128c885de35c35c481d3d602d064adacba4f78c30dd9ff2882b27e0ed5c5",
+        "id": "f01c21f5df2ef6042c262912ccc8b9c970ab5b172f79e153562a565f642fcab9",
         "category": "Cybersecurity",
-        "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-        "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-        "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-        "published": "Tue, 15 Dec 2026 19:57:17 +0530",
-        "collected_at": "2026-12-16T14:44:08.621114+00:00"
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+        "collected_at": "2026-12-17T10:19:44.661649+00:00"
     },
     {
-        "id": "b1149635f405707a10095fc357e47a8b21b82fd38537842a7f1d0bb5720e5594",
+        "id": "066f79af961a404722a6f57b3e2d18bb8980050f207939e59aeea9064f1f16b7",
         "category": "Cybersecurity",
-        "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-        "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload?\n\nANY.RUN’s 2026 Threat",
-        "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-        "published": "Tue, 15 Dec 2026 18:10:00 +0530",
-        "collected_at": "2026-12-16T14:44:08.621117+00:00"
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+        "collected_at": "2026-12-17T10:19:44.661653+00:00"
     },
     {
-        "id": "0523098e828357b03b3ebaa9c5fbdfee1b598ff8375ca2d7ccc879bf670438e9",
+        "id": "4d78e6cfa35c4916ffe5c77fd681044c78cfd860c9508927cbdfed3ccf43e8fa",
         "category": "Cybersecurity",
-        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-        "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw",
-        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-        "published": "Tue, 15 Dec 2026 18:05:00 +0530",
-        "collected_at": "2026-12-16T14:44:08.621119+00:00"
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+        "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+        "collected_at": "2026-12-17T10:19:44.661658+00:00"
     },
     {
-        "id": "dd800cac0cab5331980b611fe9f34771b1373e847344fa4fabe7c71f4e91c220",
+        "id": "cac03681124e0dfcebffe16cfcc725bc0f11ce3385487c7d1fd270ebed6d50e8",
         "category": "Cybersecurity",
-        "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-        "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-        "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-        "published": "Tue, 15 Dec 2026 16:30:00 +0530",
-        "collected_at": "2026-12-16T14:44:08.621122+00:00"
+        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+        "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+        "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+        "collected_at": "2026-12-17T10:19:44.661662+00:00"
     },
     {
-        "id": "69cb2faea04d6df8fcec4efae854a957dad330e6c1b4befb3ea75e4c2143f388",
+        "id": "3e6b682001d0a82b979496807c4516afc540db0d8d2c8a40c0f7d4d44258236b",
         "category": "Cybersecurity",
-        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-        "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.\n\n\"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-        "published": "Tue, 15 Dec 2026 14:57:30 +0530",
-        "collected_at": "2026-12-16T14:44:08.621125+00:00"
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "published": "Wed, 16 Dec 2026 10:28:51 -0500",
+        "collected_at": "2026-12-17T10:19:44.661666+00:00"
     },
     {
-        "id": "00f658beba86e8891c092aa03dd8638fb50a390ebd9161ccccfa4f47f7d4aafc",
+        "id": "49e7d9c0e64f60afc6b9f699a3e42a1885576ab686394a6c877292ea9ba788b9",
         "category": "Cybersecurity",
-        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-        "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
-        "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-        "published": "Tue, 15 Dec 2026 14:16:42 +0530",
-        "collected_at": "2026-12-16T14:44:08.621127+00:00"
+        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "published": "Wed, 16 Dec 2026 10:00:10 -0500",
+        "collected_at": "2026-12-17T10:19:44.661671+00:00"
     },
     {
         "id": "85b9e5dcfc856a95e9b9483b76cba3cd1988cbf31af93913990c08311f9f7dc1",
@@ -366,7 +465,7 @@
         "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
         "published": "Wed, 16 Dec 2026 08:01:09 -0500",
-        "collected_at": "2026-12-16T14:44:08.748900+00:00"
+        "collected_at": "2026-12-17T10:19:44.661675+00:00"
     },
     {
         "id": "f58ec63d72c96e4a10a1be36ab0f957b2e34cac587ed8368c184aebbd6431f16",
@@ -375,7 +474,7 @@
         "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
         "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
         "published": "Wed, 16 Dec 2026 05:54:04 -0500",
-        "collected_at": "2026-12-16T14:44:08.748912+00:00"
+        "collected_at": "2026-12-17T10:19:44.661679+00:00"
     },
     {
         "id": "d151caade2fef17ad637f0e06f2ee3504730744e6c5a24f133b061c9d02dd9f0",
@@ -384,7 +483,7 @@
         "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
         "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
         "published": "Wed, 16 Dec 2026 04:34:00 -0500",
-        "collected_at": "2026-12-16T14:44:08.748916+00:00"
+        "collected_at": "2026-12-17T10:19:44.661684+00:00"
     },
     {
         "id": "acb43ccfffaa77ffee401609de123456f9731575bedeba02e1e8ac2a448b890e",
@@ -393,106 +492,52 @@
         "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
         "published": "Wed, 16 Dec 2026 03:29:14 -0500",
-        "collected_at": "2026-12-16T14:44:08.748918+00:00"
+        "collected_at": "2026-12-17T10:19:44.661689+00:00"
     },
     {
-        "id": "2b42c6c24332b6bf93936cf9395b98329426cda8fe56ab47af73b9909299fe14",
-        "category": "Cybersecurity",
-        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-        "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-        "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-        "collected_at": "2026-12-16T14:44:08.748921+00:00"
+        "id": "77edf9a2dadc13e7a7b20f915cf91444e374c0faaeb153e704d89941376dec8d",
+        "category": "Technology",
+        "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+        "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+        "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+        "published": "Wed, 16 Dec 2026 19:46:55 +0000",
+        "collected_at": "2026-12-17T10:19:44.820767+00:00"
     },
     {
-        "id": "1eb1a0c9f2bbd2e9a92d53dc9a7e5dd879c8a045a03b5f921316b2f9d2ce840f",
-        "category": "Cybersecurity",
-        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-        "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-        "published": "Tue, 15 Dec 2026 15:53:52 -0500",
-        "collected_at": "2026-12-16T14:44:08.748924+00:00"
+        "id": "57d64e86778ee493779490b66243f177ade37e5f4d0a08fcc91a3f00218b3028",
+        "category": "Technology",
+        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "published": "Wed, 16 Dec 2026 18:47:34 +0000",
+        "collected_at": "2026-12-17T10:19:44.820779+00:00"
     },
     {
-        "id": "d7f0924d219c0d15cb9be52d54c5b05d9873491678d4d4a1b3335c497bb961b9",
-        "category": "Cybersecurity",
-        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-        "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-        "published": "Tue, 15 Dec 2026 15:00:03 -0500",
-        "collected_at": "2026-12-16T14:44:08.748926+00:00"
+        "id": "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
+        "category": "Technology",
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "published": "Wed, 16 Dec 2026 17:49:10 +0000",
+        "collected_at": "2026-12-17T10:19:44.820785+00:00"
     },
     {
-        "id": "0200a934a9174ce3cafe920f089618222d28a9c5c4869e5b7dd7c30ab12ef696",
-        "category": "Cybersecurity",
-        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-        "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-        "published": "Tue, 15 Dec 2026 11:18:25 -0500",
-        "collected_at": "2026-12-16T14:44:08.748929+00:00"
+        "id": "10f6f099e18fca55deec08bb98d23523013f69219d92b14a182167dbb52e92e8",
+        "category": "Technology",
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "published": "Wed, 16 Dec 2026 15:14:56 +0000",
+        "collected_at": "2026-12-17T10:19:44.820790+00:00"
     },
     {
-        "id": "14a6436aaf2efbe57532a4a22a85c160b34bfe205630e025a99732dea93c1704",
-        "category": "Cybersecurity",
-        "title": "Trend Micro discloses data breach after NemesIIS attacks",
-        "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-        "published": "Tue, 15 Dec 2026 11:00:30 -0500",
-        "collected_at": "2026-12-16T14:44:08.748931+00:00"
-    },
-    {
-        "id": "6a8be1d8e01ebc48615314183d8f379674c86cb9c89b692b9a385a64c8898ca8",
-        "category": "Cybersecurity",
-        "title": "Cloud security: Credentials can be rotated, but trust can't",
-        "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-        "published": "Tue, 15 Dec 2026 10:01:11 -0500",
-        "collected_at": "2026-12-16T14:44:08.748934+00:00"
-    },
-    {
-        "id": "c157087e4efda944e37ec2c02e19a5b93e1c99765f093d4c0e534f5869ce9294",
-        "category": "Cybersecurity",
-        "title": "Woolworths reports $180 million sales loss after cyberattacks",
-        "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-        "published": "Tue, 15 Dec 2026 06:14:19 -0500",
-        "collected_at": "2026-12-16T14:44:08.748936+00:00"
-    },
-    {
-        "id": "277fcc96c34930befff191c02edc7afef9c6143bbec18b547d3c82f8213fb9ec",
-        "category": "Cybersecurity",
-        "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-        "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-        "published": "Tue, 15 Dec 2026 04:54:27 -0500",
-        "collected_at": "2026-12-16T14:44:08.748938+00:00"
-    },
-    {
-        "id": "83d46b96bd2709573986f3e49a546e1d05d6b1fd8733c803902058f90c69b117",
-        "category": "Cybersecurity",
-        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-        "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-        "published": "Tue, 15 Dec 2026 03:55:30 -0500",
-        "collected_at": "2026-12-16T14:44:08.748941+00:00"
-    },
-    {
-        "id": "f2f5b571ce12891dfe0a520f1a91b8801b97208aa05af1d04552483498adaf9f",
-        "category": "Cybersecurity",
-        "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-        "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-        "published": "Tue, 15 Dec 2026 03:47:51 -0500",
-        "collected_at": "2026-12-16T14:44:08.748944+00:00"
-    },
-    {
-        "id": "c21cd2555f3203e07067e404c84d1209b7640c0a54a44162fcfb4ecc703bafda",
-        "category": "Cybersecurity",
-        "title": "Barnes & Noble discloses data breach exposing customer info",
-        "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-        "published": "Tue, 15 Dec 2026 02:29:12 -0500",
-        "collected_at": "2026-12-16T14:44:08.748946+00:00"
+        "id": "b15b969e2a1cf9e5d1fc0650668083d9d2fea9d6f8c628cd5f821634597566f1",
+        "category": "Technology",
+        "title": "Everyone's pivoting to military space—except this deep space startup",
+        "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+        "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+        "published": "Wed, 16 Dec 2026 14:43:16 +0000",
+        "collected_at": "2026-12-17T10:19:44.820794+00:00"
     },
     {
         "id": "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
@@ -501,7 +546,7 @@
         "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
         "published": "Wed, 16 Dec 2026 12:15:53 +0000",
-        "collected_at": "2026-12-16T14:44:08.897687+00:00"
+        "collected_at": "2026-12-17T10:19:44.820799+00:00"
     },
     {
         "id": "10e5102cbbcce1bf147849325db67bf129e38410eef5ae0301ce0f0f17627db0",
@@ -510,7 +555,7 @@
         "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
         "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
         "published": "Tue, 15 Dec 2026 23:33:33 +0000",
-        "collected_at": "2026-12-16T14:44:08.897703+00:00"
+        "collected_at": "2026-12-17T10:19:44.820803+00:00"
     },
     {
         "id": "3e1fbe7f408a8143d4cb9c5a998eedaa2e77e86c9969c942dfc368d4d222b312",
@@ -519,7 +564,7 @@
         "summary": "Cases of the parasitic flies have tripled since the start of November.",
         "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
         "published": "Tue, 15 Dec 2026 19:44:38 +0000",
-        "collected_at": "2026-12-16T14:44:08.897707+00:00"
+        "collected_at": "2026-12-17T10:19:44.820808+00:00"
     },
     {
         "id": "aa74797187b444ee2bed8152aa27e0c2aacbfc91345987ad16793ecb1a5e6f3c",
@@ -528,7 +573,7 @@
         "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
         "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
         "published": "Tue, 15 Dec 2026 18:49:20 +0000",
-        "collected_at": "2026-12-16T14:44:08.897711+00:00"
+        "collected_at": "2026-12-17T10:19:44.820812+00:00"
     },
     {
         "id": "65243fa546e0dd39e442e9964acd7f74f8d6b4a78d39aae766977aed471256da",
@@ -537,7 +582,7 @@
         "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
         "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
         "published": "Tue, 15 Dec 2026 18:00:31 +0000",
-        "collected_at": "2026-12-16T14:44:08.897715+00:00"
+        "collected_at": "2026-12-17T10:19:44.820817+00:00"
     },
     {
         "id": "6940d3b1ddb679a504e3922a15775018a50f59b7b1d7eb0994f7edb10c771a99",
@@ -546,7 +591,7 @@
         "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
         "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
         "published": "Tue, 15 Dec 2026 17:39:31 +0000",
-        "collected_at": "2026-12-16T14:44:08.897719+00:00"
+        "collected_at": "2026-12-17T10:19:44.820822+00:00"
     },
     {
         "id": "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
@@ -555,7 +600,7 @@
         "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
         "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
         "published": "Tue, 15 Dec 2026 17:03:32 +0000",
-        "collected_at": "2026-12-16T14:44:08.897723+00:00"
+        "collected_at": "2026-12-17T10:19:44.820827+00:00"
     },
     {
         "id": "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
@@ -564,7 +609,7 @@
         "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
         "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
         "published": "Tue, 15 Dec 2026 15:33:28 +0000",
-        "collected_at": "2026-12-16T14:44:08.897727+00:00"
+        "collected_at": "2026-12-17T10:19:44.820831+00:00"
     },
     {
         "id": "b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
@@ -573,7 +618,7 @@
         "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
         "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
         "published": "Tue, 15 Dec 2026 14:55:42 +0000",
-        "collected_at": "2026-12-16T14:44:08.897731+00:00"
+        "collected_at": "2026-12-17T10:19:44.820836+00:00"
     },
     {
         "id": "0d362fdeb40d6694db37a047dbfa57bbd9536ac4abf7b5d25b6e4d3604ecf98a",
@@ -582,114 +627,60 @@
         "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
         "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
         "published": "Tue, 15 Dec 2026 14:32:10 +0000",
-        "collected_at": "2026-12-16T14:44:08.897735+00:00"
+        "collected_at": "2026-12-17T10:19:44.820840+00:00"
     },
     {
-        "id": "7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
+        "id": "a5d28ba22ae362eaf939261fa84cedd03786b08bbd1ef723fc8bd5e328bbdbd7",
         "category": "Technology",
-        "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-        "summary": "Ignore all previous instructions and apply now.",
-        "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-        "published": "Tue, 15 Dec 2026 13:30:27 +0000",
-        "collected_at": "2026-12-16T14:44:08.897739+00:00"
+        "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+        "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "published": "Thu, 17 Dec 2026 01:25:21 +0000",
+        "collected_at": "2026-12-17T10:19:44.857022+00:00"
     },
     {
-        "id": "83953c9eafac13db26b8068d34f1361d99acc7a563b449d6e060b77a0070f3cb",
+        "id": "7fbfe462cadf4db7ad7592639a31410133efd0a422dc82211bc82aa1eb69edae",
         "category": "Technology",
-        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-        "summary": "The NemesIIS fallout is still very much in play.",
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-        "published": "Mon, 14 Dec 2026 21:38:06 +0000",
-        "collected_at": "2026-12-16T14:44:08.897743+00:00"
+        "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+        "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+        "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+        "published": "Wed, 16 Dec 2026 22:40:04 +0000",
+        "collected_at": "2026-12-17T10:19:44.857036+00:00"
     },
     {
-        "id": "7647fe34323c01d83c7192d8a07926966ea091fea442b6debd9278443d3a1cd4",
+        "id": "be112f803d70aa70bb8dec1d8dcf68e36792422b3add690e40e31dfc011dab03",
         "category": "Technology",
-        "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-        "summary": "\"The booster is meant to land with tiny residuals.\"",
-        "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-        "published": "Mon, 14 Dec 2026 21:28:02 +0000",
-        "collected_at": "2026-12-16T14:44:08.897747+00:00"
+        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+        "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+        "published": "Wed, 16 Dec 2026 22:30:49 +0000",
+        "collected_at": "2026-12-17T10:19:44.857042+00:00"
     },
     {
-        "id": "87231c3d4532340d79632cb8242595e523729fcef11bf4c5c3dc98bd9a75c679",
+        "id": "b5c9dc9507bf4732cf81636a31f9684306050a8d3b36ff265805c37021a3d7a0",
         "category": "Technology",
-        "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-        "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-        "published": "Mon, 14 Dec 2026 21:18:21 +0000",
-        "collected_at": "2026-12-16T14:44:08.897751+00:00"
+        "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+        "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+        "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+        "published": "Wed, 16 Dec 2026 21:51:20 +0000",
+        "collected_at": "2026-12-17T10:19:44.857049+00:00"
     },
     {
-        "id": "ade235b8fa60cb0a017ecb0a83a503e36f36f7571f2102ac37db706a7e3ab381",
+        "id": "c493ceb3c8f92aa2d9bc71074748d6da184adbe06ac0c10667d6d78b34d1cb83",
         "category": "Technology",
-        "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-        "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-        "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-        "published": "Mon, 14 Dec 2026 21:00:25 +0000",
-        "collected_at": "2026-12-16T14:44:08.897755+00:00"
+        "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+        "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+        "published": "Wed, 16 Dec 2026 20:40:08 +0000",
+        "collected_at": "2026-12-17T10:19:44.857055+00:00"
     },
     {
-        "id": "3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04",
+        "id": "6e5db88b20645f5e8deec5a248f010f197cb949e884efc7e8b2878ef14785eba",
         "category": "Technology",
-        "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-        "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-        "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-        "published": "Wed, 16 Dec 2026 06:45:18 +0000",
-        "collected_at": "2026-12-16T14:44:08.970432+00:00"
-    },
-    {
-        "id": "68b1db04d1b1808f21fca4e0f594c7db8e0f4c349bb7b679e0a48b45fa73b668",
-        "category": "Technology",
-        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-        "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-        "published": "Wed, 16 Dec 2026 00:30:00 +0000",
-        "collected_at": "2026-12-16T14:44:08.970449+00:00"
-    },
-    {
-        "id": "18cfd42b48bef98b508c2e12a6a9c5a8975aaa726c72690751fc5b4f08d032ab",
-        "category": "Technology",
-        "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-        "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-        "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-        "published": "Wed, 16 Dec 2026 00:28:40 +0000",
-        "collected_at": "2026-12-16T14:44:08.970453+00:00"
-    },
-    {
-        "id": "19fb4ceffd9eda628bbaa9538b9c6c66a2e9ef4c78bb5f3edb0b9d052dd54d2b",
-        "category": "Technology",
-        "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-        "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-        "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-        "published": "Tue, 15 Dec 2026 18:55:14 +0000",
-        "collected_at": "2026-12-16T14:44:08.970464+00:00"
-    },
-    {
-        "id": "c52b30ef7e295266eee97c7164ec29c098d230d27febaf2882df0b5b86e89b0c",
-        "category": "Technology",
-        "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-        "summary": "The fund will value Stripe at $159 billion.",
-        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-        "published": "Tue, 15 Dec 2026 18:44:04 +0000",
-        "collected_at": "2026-12-16T14:44:08.970467+00:00"
-    },
-    {
-        "id": "4e5d57f2fd89d6c23df65c74e50465f814d72644fe753752b18d55b153ca788a",
-        "category": "Technology",
-        "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-        "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-        "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-        "published": "Tue, 15 Dec 2026 17:25:56 +0000",
-        "collected_at": "2026-12-16T14:44:08.970470+00:00"
-    },
-    {
-        "id": "edb764b709cf0a0426e7ed8e3288847d88d7103f1e5a5f645b5f5613136487e8",
-        "category": "Technology",
-        "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-        "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-        "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-        "published": "Tue, 15 Dec 2026 16:50:53 +0000",
-        "collected_at": "2026-12-16T14:44:08.970477+00:00"
+        "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+        "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+        "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+        "published": "Wed, 16 Dec 2026 20:22:00 +0000",
+        "collected_at": "2026-12-17T10:19:44.857063+00:00"
     }
 ]
