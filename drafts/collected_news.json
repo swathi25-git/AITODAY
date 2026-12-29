@@ -1,12 +1,39 @@
 [
     {
+        "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
+        "category": "Artificial Intelligence",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "published": "Mon, 28 Dec 2026 22:30:28 +0000",
+        "collected_at": "2026-12-29T11:29:17.713243+00:00"
+    },
+    {
+        "id": "018aafb49a16e42e3851c20580c3e0d1f3063cb51e1ac161518102506086f3c0",
+        "category": "Artificial Intelligence",
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "published": "Mon, 28 Dec 2026 21:27:00 +0000",
+        "collected_at": "2026-12-29T11:29:17.713261+00:00"
+    },
+    {
+        "id": "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471",
+        "category": "Artificial Intelligence",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+        "collected_at": "2026-12-29T11:29:17.713267+00:00"
+    },
+    {
         "id": "30bce7bad3c21c42ea7ddfe1de275ccb60c7ad5f6975a87ab9c9876a31493b50",
         "category": "Artificial Intelligence",
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
         "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
         "published": "Sun, 27 Dec 2026 22:15:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.645559+00:00"
+        "collected_at": "2026-12-29T11:29:17.713272+00:00"
     },
     {
         "id": "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88",
@@ -15,7 +42,7 @@
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "published": "Sun, 27 Dec 2026 19:32:22 +0000",
-        "collected_at": "2026-12-28T12:09:08.645575+00:00"
+        "collected_at": "2026-12-29T11:29:17.713279+00:00"
     },
     {
         "id": "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53",
@@ -24,16 +51,16 @@
         "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
         "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
         "published": "Sun, 27 Dec 2026 17:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.645580+00:00"
+        "collected_at": "2026-12-29T11:29:17.713284+00:00"
     },
     {
         "id": "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca",
         "category": "Artificial Intelligence",
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "published": "Sat, 26 Dec 2026 21:30:32 +0000",
-        "collected_at": "2026-12-28T12:09:08.645584+00:00"
+        "collected_at": "2026-12-29T11:29:17.713289+00:00"
     },
     {
         "id": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
@@ -42,7 +69,7 @@
         "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
         "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
         "published": "Sat, 26 Dec 2026 18:25:12 +0000",
-        "collected_at": "2026-12-28T12:09:08.645588+00:00"
+        "collected_at": "2026-12-29T11:29:17.713298+00:00"
     },
     {
         "id": "fb66b7d2b18afd17183652cac9ef84489c4de47b298128939abf8f1bb16c6433",
@@ -51,7 +78,7 @@
         "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
         "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
         "published": "Fri, 25 Dec 2026 23:25:29 +0000",
-        "collected_at": "2026-12-28T12:09:08.645592+00:00"
+        "collected_at": "2026-12-29T11:29:17.713304+00:00"
     },
     {
         "id": "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
@@ -60,7 +87,7 @@
         "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "published": "Thu, 24 Dec 2026 22:32:42 +0000",
-        "collected_at": "2026-12-28T12:09:08.645596+00:00"
+        "collected_at": "2026-12-29T11:29:17.713309+00:00"
     },
     {
         "id": "7d4a715e87ef99d0d05d8d671985096778cad43a54bf7a605b1817206f95c239",
@@ -69,7 +96,7 @@
         "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
         "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
         "published": "Thu, 24 Dec 2026 16:01:28 +0000",
-        "collected_at": "2026-12-28T12:09:08.645603+00:00"
+        "collected_at": "2026-12-29T11:29:17.713314+00:00"
     },
     {
         "id": "ffc4db7543a2a95299df3efb1453345936212ff9a44395537748b333936fd933",
@@ -78,7 +105,7 @@
         "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
         "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.645608+00:00"
+        "collected_at": "2026-12-29T11:29:17.713319+00:00"
     },
     {
         "id": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
@@ -87,7 +114,7 @@
         "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
         "published": "Wed, 23 Dec 2026 22:19:38 +0000",
-        "collected_at": "2026-12-28T12:09:08.645612+00:00"
+        "collected_at": "2026-12-29T11:29:17.713323+00:00"
     },
     {
         "id": "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
@@ -96,7 +123,7 @@
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
         "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "published": "Wed, 23 Dec 2026 18:51:10 +0000",
-        "collected_at": "2026-12-28T12:09:08.645616+00:00"
+        "collected_at": "2026-12-29T11:29:17.713328+00:00"
     },
     {
         "id": "1cc0345fc45a9f5e190ffebd9bf8149c78f331be49354ae798cb669205dc2ab6",
@@ -105,34 +132,25 @@
         "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
         "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
         "published": "Wed, 23 Dec 2026 18:12:10 +0000",
-        "collected_at": "2026-12-28T12:09:08.645619+00:00"
+        "collected_at": "2026-12-29T11:29:17.713332+00:00"
     },
     {
-        "id": "97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b",
+        "id": "db2e38410652bdab2a303e5d287f701556c3f7deaafec84636cda1cdf0ff837d",
         "category": "Artificial Intelligence",
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "published": "Wed, 23 Dec 2026 16:43:29 +0000",
-        "collected_at": "2026-12-28T12:09:08.645623+00:00"
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+        "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "collected_at": "2026-12-29T11:29:17.992552+00:00"
     },
     {
-        "id": "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
+        "id": "97c8a3f9b57abad4513c4ab594d836a38472457f1f5dc7c42b844aab09d128eb",
         "category": "Artificial Intelligence",
-        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "published": "Tue, 22 Dec 2026 21:13:30 +0000",
-        "collected_at": "2026-12-28T12:09:08.645626+00:00"
-    },
-    {
-        "id": "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
-        "category": "Artificial Intelligence",
-        "title": "AI agents are asking questions about their consciousness",
-        "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "published": "Tue, 22 Dec 2026 20:43:51 +0000",
-        "collected_at": "2026-12-28T12:09:08.645630+00:00"
+        "title": "Four predictions for cybersecurity in 2027",
+        "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "collected_at": "2026-12-29T11:29:17.992568+00:00"
     },
     {
         "id": "ee44b62c8b76728e7424e33debf5aee9cf22583b98bcc24b22a127c30b2695cc",
@@ -141,7 +159,7 @@
         "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
         "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
         "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786530+00:00"
+        "collected_at": "2026-12-29T11:29:17.992573+00:00"
     },
     {
         "id": "ca3c38cd6900152450409c0acae84ad0ae866984429a3be61adf2b4764acb81e",
@@ -150,7 +168,7 @@
         "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
         "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
         "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786543+00:00"
+        "collected_at": "2026-12-29T11:29:17.992580+00:00"
     },
     {
         "id": "85c48f5412e0ee23b3ddf00a1ff4eb7e4efb2ffca05582638ae8f8b83e0fbc87",
@@ -159,7 +177,7 @@
         "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
         "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "published": "Fri, 25 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786548+00:00"
+        "collected_at": "2026-12-29T11:29:17.992585+00:00"
     },
     {
         "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
@@ -168,7 +186,7 @@
         "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
         "published": "Thu, 24 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786553+00:00"
+        "collected_at": "2026-12-29T11:29:17.992590+00:00"
     },
     {
         "id": "2dc8c439c741853f6ebc0a8d4321499f56be2010b045e6e74c399e14b6a862bd",
@@ -177,7 +195,7 @@
         "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
         "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
         "published": "Wed, 23 Dec 2026 17:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786557+00:00"
+        "collected_at": "2026-12-29T11:29:17.992596+00:00"
     },
     {
         "id": "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f",
@@ -186,7 +204,7 @@
         "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
         "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
         "published": "Wed, 23 Dec 2026 17:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786560+00:00"
+        "collected_at": "2026-12-29T11:29:17.992600+00:00"
     },
     {
         "id": "77dd9fc472c299888e829459562fd45cb560fd2f7cd9d1bad75d4a6db30685fd",
@@ -195,7 +213,7 @@
         "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
         "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
         "published": "Wed, 23 Dec 2026 17:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786564+00:00"
+        "collected_at": "2026-12-29T11:29:17.992605+00:00"
     },
     {
         "id": "7053f9c6073a4af61c274c4abf19baa9bae10625725f2802fe84c7e2be9d98a7",
@@ -204,25 +222,124 @@
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;",
         "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
         "published": "Wed, 23 Dec 2026 13:10:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786567+00:00"
+        "collected_at": "2026-12-29T11:29:17.992609+00:00"
     },
     {
-        "id": "f35b6acdb810f36ea2a6cb62a19a8e12e343e41bca7b7a90c8ce34989a7f6d72",
-        "category": "Artificial Intelligence",
-        "title": "This astrophysicist’s techniques could reveal the very first stars",
-        "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a postdoctoral&#8230;",
-        "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-        "published": "Wed, 23 Dec 2026 10:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786570+00:00"
+        "id": "342f77946780c1c80571b029dac980be1121ec87fce42b0d90f0095aaacdee3f",
+        "category": "Cybersecurity",
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "published": "Tue, 29 Dec 2026 13:20:25 +0530",
+        "collected_at": "2026-12-29T11:29:18.264116+00:00"
     },
     {
-        "id": "0694f395fcb90d8fd65482402227f3eba509459f1feb5c192d8ec97e22d8d180",
-        "category": "Artificial Intelligence",
-        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
-        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-        "published": "Tue, 22 Dec 2026 13:10:00 +0000",
-        "collected_at": "2026-12-28T12:09:08.786573+00:00"
+        "id": "456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7",
+        "category": "Cybersecurity",
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+        "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "published": "Tue, 29 Dec 2026 09:48:04 +0530",
+        "collected_at": "2026-12-29T11:29:18.264133+00:00"
+    },
+    {
+        "id": "3bc5bd7cdf7740126638ece6a57b0359cb66f5d0c5195fc66ce082ab1c80decf",
+        "category": "Cybersecurity",
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
+        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "published": "Tue, 29 Dec 2026 09:37:44 +0530",
+        "collected_at": "2026-12-29T11:29:18.264138+00:00"
+    },
+    {
+        "id": "25292a9e203e600b8c91f2aee344233399568ab7118d34e70045be2d30787d26",
+        "category": "Cybersecurity",
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "published": "Tue, 29 Dec 2026 09:18:40 +0530",
+        "collected_at": "2026-12-29T11:29:18.264143+00:00"
+    },
+    {
+        "id": "2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5",
+        "category": "Cybersecurity",
+        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+        "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "published": "Tue, 29 Dec 2026 09:06:54 +0530",
+        "collected_at": "2026-12-29T11:29:18.264148+00:00"
+    },
+    {
+        "id": "507c76e35e2e8a71079f7c82bbfa59778169c24162b493321065ce3930022472",
+        "category": "Cybersecurity",
+        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+        "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+        "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+        "published": "Tue, 29 Dec 2026 08:48:00 +0530",
+        "collected_at": "2026-12-29T11:29:18.264153+00:00"
+    },
+    {
+        "id": "4421ce592d73d19df656c9f74df836577b270a3361cdbbaeb0f5785e0b9b29a3",
+        "category": "Cybersecurity",
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "published": "Tue, 29 Dec 2026 08:47:05 +0530",
+        "collected_at": "2026-12-29T11:29:18.264157+00:00"
+    },
+    {
+        "id": "cd012c811f7ff589031790a29ddc51499cebd40aa9660dc663146714cc6444e2",
+        "category": "Cybersecurity",
+        "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+        "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.\n\nThe only release with",
+        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+        "published": "Tue, 29 Dec 2026 08:31:25 +0530",
+        "collected_at": "2026-12-29T11:29:18.264162+00:00"
+    },
+    {
+        "id": "38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e",
+        "category": "Cybersecurity",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+        "collected_at": "2026-12-29T11:29:18.264171+00:00"
+    },
+    {
+        "id": "25cd586db4c24d284fe037c84aa08dfa8c4784c5c8e43c028679e70458b12dac",
+        "category": "Cybersecurity",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes.\n\n\"One reached a company's",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+        "collected_at": "2026-12-29T11:29:18.264176+00:00"
+    },
+    {
+        "id": "4f0ea43b164b5f1a292c949bd9f908bc3c4ccf7f7402777aef5d3c92034491bb",
+        "category": "Cybersecurity",
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+        "collected_at": "2026-12-29T11:29:18.264181+00:00"
+    },
+    {
+        "id": "574c930342af3379273b86c9548229fc11aed874fedc676ea7d20149e34eda3a",
+        "category": "Cybersecurity",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+        "collected_at": "2026-12-29T11:29:18.264186+00:00"
+    },
+    {
+        "id": "49fdd605ecb553e78dac59d8c9103b595ffb9bc736fd178463337f8989e4a212",
+        "category": "Cybersecurity",
+        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+        "collected_at": "2026-12-29T11:29:18.264192+00:00"
     },
     {
         "id": "fe5e5d7699d51489a637dade5c2e1eea8803a5da7fb7b01dda44a88100a46601",
@@ -231,7 +348,7 @@
         "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
         "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
         "published": "Mon, 28 Dec 2026 11:16:55 +0530",
-        "collected_at": "2026-12-28T12:09:08.936162+00:00"
+        "collected_at": "2026-12-29T11:29:18.264196+00:00"
     },
     {
         "id": "c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332",
@@ -240,124 +357,106 @@
         "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
         "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
         "published": "Mon, 28 Dec 2026 10:04:56 +0530",
-        "collected_at": "2026-12-28T12:09:08.936174+00:00"
+        "collected_at": "2026-12-29T11:29:18.264202+00:00"
     },
     {
-        "id": "7554ecbe47e372d1516c610cdbfb08a7076ab168f093c008027abe195b52a444",
+        "id": "78317cad05ec47a923fee0f07a0a2b2efd480961bdea9cdf9c6e72bc50580129",
         "category": "Cybersecurity",
-        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
-        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-        "published": "Mon, 28 Dec 2026 09:46:20 +0530",
-        "collected_at": "2026-12-28T12:09:08.936178+00:00"
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "published": "Tue, 29 Dec 2026 05:56:50 -0500",
+        "collected_at": "2026-12-29T11:29:18.363707+00:00"
     },
     {
-        "id": "6b6899539012a11970f6d81c177291e577782929bc0b6207f05af69f700aa7ad",
+        "id": "f1b4936fcbbad5c8f66f9fd1d10e3f80ba3f87c0d6a3ae9461e668be6de10b4c",
         "category": "Cybersecurity",
-        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-        "published": "Mon, 28 Dec 2026 09:19:24 +0530",
-        "collected_at": "2026-12-28T12:09:08.936183+00:00"
+        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "published": "Tue, 29 Dec 2026 04:16:32 -0500",
+        "collected_at": "2026-12-29T11:29:18.363720+00:00"
     },
     {
-        "id": "a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77",
+        "id": "e19ccfcf9c60494b20ad6a73ebfc3b7396a61653cab9c15501f6c3573abc1052",
         "category": "Cybersecurity",
-        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-        "published": "Mon, 28 Dec 2026 08:34:29 +0530",
-        "collected_at": "2026-12-28T12:09:08.936186+00:00"
+        "title": "Citrix discloses breach, urges customers to rotate credentials",
+        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "published": "Tue, 29 Dec 2026 03:14:58 -0500",
+        "collected_at": "2026-12-29T11:29:18.363726+00:00"
     },
     {
-        "id": "e2f7fc1710f01712751d2938f3dc3c78d1e1fd9ed4c7f8d73c609602b0829121",
+        "id": "60cc62fe113ab322c08d7a354c07bcfd63e0b6e86c9814051b50a1a00f9f5e51",
         "category": "Cybersecurity",
-        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
-        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-        "published": "Sat, 26 Dec 2026 14:17:44 +0530",
-        "collected_at": "2026-12-28T12:09:08.936190+00:00"
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+        "collected_at": "2026-12-29T11:29:18.363731+00:00"
     },
     {
-        "id": "ae7e46dbea821d3fb7302c592acd7eec5ccda7eaff5b10685ed11059e1db61b0",
+        "id": "fe0500f066b85751ee35b6d55c2c629a5dc1c6c6125b646062d4d198e56494e0",
         "category": "Cybersecurity",
-        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-        "published": "Sat, 26 Dec 2026 12:16:11 +0530",
-        "collected_at": "2026-12-28T12:09:08.936194+00:00"
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "published": "Mon, 28 Dec 2026 16:37:41 -0500",
+        "collected_at": "2026-12-29T11:29:18.363736+00:00"
     },
     {
-        "id": "b1b86a7fbec937cba901c49591780aa14d46f2223a5cfd29f0e5f40a705c866b",
+        "id": "88d1867898fb0b68bf27081d0bdfe31feef6e2cce85348cba463066dc86f03bc",
         "category": "Cybersecurity",
-        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-        "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-        "published": "Sat, 26 Dec 2026 03:40:54 +0530",
-        "collected_at": "2026-12-28T12:09:08.936197+00:00"
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "published": "Mon, 28 Dec 2026 14:59:35 -0500",
+        "collected_at": "2026-12-29T11:29:18.363740+00:00"
     },
     {
-        "id": "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358",
+        "id": "253a7835f2b990457fa363459628a7b6055d47bd3cdb374d69355fde3cccd86e",
         "category": "Cybersecurity",
-        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-        "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-        "collected_at": "2026-12-28T12:09:08.936201+00:00"
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+        "collected_at": "2026-12-29T11:29:18.363745+00:00"
     },
     {
-        "id": "29356c40f4d45a359bb0c119b54725a566914082d1b249efa94a4749358fdcca",
+        "id": "d4219c9c6918bb93f8cc5c72ae01b352d7f6a3868e13b035508a66e3f8ec9f4f",
         "category": "Cybersecurity",
-        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-        "published": "Fri, 25 Dec 2026 22:49:21 +0530",
-        "collected_at": "2026-12-28T12:09:08.936205+00:00"
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+        "collected_at": "2026-12-29T11:29:18.363749+00:00"
     },
     {
-        "id": "6db379bbc81eb79d467da42aced22624be66a50d4d77dea66233ccd6c5bc77d2",
+        "id": "8acc890e49f2f1721bd74858f6802af23e35aaf98fc67cddecaf252d410cdef3",
         "category": "Cybersecurity",
-        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
-        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "published": "Fri, 25 Dec 2026 21:23:47 +0530",
-        "collected_at": "2026-12-28T12:09:08.936209+00:00"
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "published": "Mon, 28 Dec 2026 09:39:18 -0500",
+        "collected_at": "2026-12-29T11:29:18.363754+00:00"
     },
     {
-        "id": "1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622",
+        "id": "a10e6d78103dae6e55624f4ea324a9a3d60496fd12bdf62b0ecb5e9b968337b7",
         "category": "Cybersecurity",
-        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-        "published": "Fri, 25 Dec 2026 15:31:01 +0530",
-        "collected_at": "2026-12-28T12:09:08.936212+00:00"
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+        "collected_at": "2026-12-29T11:29:18.363759+00:00"
     },
     {
-        "id": "b53c2986a4bf29d6e1f30831fc63e8202e3c093b0f56c572867af9afdf5c54e3",
+        "id": "017f14f3972ee8ebbda992ddbbfcdf9e04b457ff3736b90eb9b587bec92b6c2c",
         "category": "Cybersecurity",
-        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-        "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-        "collected_at": "2026-12-28T12:09:08.936216+00:00"
-    },
-    {
-        "id": "959925edd58a103761fdf212817470293ff52b9d13098b646b9cb07ab7e4f353",
-        "category": "Cybersecurity",
-        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
-        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-        "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-        "collected_at": "2026-12-28T12:09:08.936219+00:00"
-    },
-    {
-        "id": "7817774d5d0affaa92c82d3712a9b3c0071d05e5b617424c9ccf873138212b55",
-        "category": "Cybersecurity",
-        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-        "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-        "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-        "collected_at": "2026-12-28T12:09:08.936223+00:00"
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+        "collected_at": "2026-12-29T11:29:18.363763+00:00"
     },
     {
         "id": "38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019",
@@ -366,7 +465,7 @@
         "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
         "published": "Sun, 27 Dec 2026 11:40:59 -0500",
-        "collected_at": "2026-12-28T12:09:09.061247+00:00"
+        "collected_at": "2026-12-29T11:29:18.363768+00:00"
     },
     {
         "id": "f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574",
@@ -375,7 +474,7 @@
         "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
         "published": "Sun, 27 Dec 2026 10:37:46 -0500",
-        "collected_at": "2026-12-28T12:09:09.061260+00:00"
+        "collected_at": "2026-12-29T11:29:18.363772+00:00"
     },
     {
         "id": "d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91",
@@ -384,7 +483,7 @@
         "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
         "published": "Sat, 26 Dec 2026 11:49:38 -0500",
-        "collected_at": "2026-12-28T12:09:09.061265+00:00"
+        "collected_at": "2026-12-29T11:29:18.363777+00:00"
     },
     {
         "id": "a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab",
@@ -393,106 +492,61 @@
         "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
         "published": "Sat, 26 Dec 2026 10:32:34 -0500",
-        "collected_at": "2026-12-28T12:09:09.061269+00:00"
+        "collected_at": "2026-12-29T11:29:18.363782+00:00"
     },
     {
-        "id": "d2c15a6e4daa0fc9341d26278bba122929bceb2efa6f49749851b2826e0db707",
-        "category": "Cybersecurity",
-        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-        "published": "Sat, 26 Dec 2026 09:31:40 -0500",
-        "collected_at": "2026-12-28T12:09:09.061272+00:00"
+        "id": "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
+        "category": "Technology",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "published": "Mon, 28 Dec 2026 21:06:04 +0000",
+        "collected_at": "2026-12-29T11:29:18.508979+00:00"
     },
     {
-        "id": "e20a35b45bf7aaf4769a86a0edd719cfd97902e39de245b571d9338b8a7e094d",
-        "category": "Cybersecurity",
-        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-        "published": "Fri, 25 Dec 2026 10:21:32 -0500",
-        "collected_at": "2026-12-28T12:09:09.061276+00:00"
+        "id": "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
+        "category": "Technology",
+        "title": "Scientists turned fish cells into lasers",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+        "published": "Mon, 28 Dec 2026 19:35:02 +0000",
+        "collected_at": "2026-12-29T11:29:18.508994+00:00"
     },
     {
-        "id": "58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519",
-        "category": "Cybersecurity",
-        "title": "Singapore healthcare data breach impacts 1.1 million people",
-        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-        "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-        "collected_at": "2026-12-28T12:09:09.061280+00:00"
+        "id": "03a243751a206fe90f2ce22b3ed54b0df308e01cc81d55b724c8d7ac770e8dc7",
+        "category": "Technology",
+        "title": "Why zombie-ant corpses linger longer",
+        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+        "published": "Mon, 28 Dec 2026 17:05:07 +0000",
+        "collected_at": "2026-12-29T11:29:18.509000+00:00"
     },
     {
-        "id": "a71864a518900ff6a13f86117dd674edd12605e6acbbd8f6cf5eebcade2e6821",
-        "category": "Cybersecurity",
-        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-        "collected_at": "2026-12-28T12:09:09.061283+00:00"
+        "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
+        "category": "Technology",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "published": "Mon, 28 Dec 2026 15:13:05 +0000",
+        "collected_at": "2026-12-29T11:29:18.509006+00:00"
     },
     {
-        "id": "af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9",
-        "category": "Cybersecurity",
-        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-        "published": "Thu, 24 Dec 2026 08:02:50 -0500",
-        "collected_at": "2026-12-28T12:09:09.061287+00:00"
+        "id": "341679192bd1b8ebb838341a4435180d696d89a443bce41f17317befe22e08ea",
+        "category": "Technology",
+        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+        "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+        "published": "Mon, 28 Dec 2026 14:00:34 +0000",
+        "collected_at": "2026-12-29T11:29:18.509012+00:00"
     },
     {
-        "id": "149133e2d413c7a46f70c0a3a52f71ccb8dc80fe1bfa21d1c409f8c58945bd31",
-        "category": "Cybersecurity",
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "published": "Thu, 24 Dec 2026 05:50:25 -0500",
-        "collected_at": "2026-12-28T12:09:09.061290+00:00"
-    },
-    {
-        "id": "1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665",
-        "category": "Cybersecurity",
-        "title": "MongoDB warns of critical flaw enabling admin password resets",
-        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-        "collected_at": "2026-12-28T12:09:09.061293+00:00"
-    },
-    {
-        "id": "8d6fb431b6771e507464fe2bd271ff83cb6d3efa73c7f33d70ef0627ee82b188",
-        "category": "Cybersecurity",
-        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-        "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-        "collected_at": "2026-12-28T12:09:09.061297+00:00"
-    },
-    {
-        "id": "fbf40d3e5166d55d4ef463c80eea5718ff761f74a0d62cc3608bac840315d0da",
-        "category": "Cybersecurity",
-        "title": "Australian agencies pause online services over holidays to thwart hackers",
-        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "published": "Wed, 23 Dec 2026 15:19:22 -0500",
-        "collected_at": "2026-12-28T12:09:09.061300+00:00"
-    },
-    {
-        "id": "fd56b5cbea44658e9b09152d391b290214af82c41ea29dd80956b2e67fdebe93",
-        "category": "Cybersecurity",
-        "title": "W3C resets all account passwords after hackers breach its systems",
-        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-        "published": "Wed, 23 Dec 2026 13:33:14 -0500",
-        "collected_at": "2026-12-28T12:09:09.061304+00:00"
-    },
-    {
-        "id": "789d5377403fddd6ccbddff70eee5079e1edd332f9d22f42a244e7bba81d7858",
-        "category": "Cybersecurity",
-        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-        "collected_at": "2026-12-28T12:09:09.061307+00:00"
+        "id": "0dedfcf6a7e464994fe2a9bdfb14694f307fe6daf303c66641f2753571c85573",
+        "category": "Technology",
+        "title": "2026 was the year that AI changed security forever",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+        "collected_at": "2026-12-29T11:29:18.509017+00:00"
     },
     {
         "id": "1265a94f1eed19cd23a215456828788dfa142bed4f7f8c3d259baa7f3e26cce8",
@@ -501,7 +555,7 @@
         "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
         "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
         "published": "Mon, 28 Dec 2026 12:00:05 +0000",
-        "collected_at": "2026-12-28T12:09:09.184861+00:00"
+        "collected_at": "2026-12-29T11:29:18.509022+00:00"
     },
     {
         "id": "5342842e274e1eb22fe92127c4311f7f9da3ad415c156f32d36ab9d44d8ba0d9",
@@ -510,7 +564,7 @@
         "summary": "This holiday season, give the gift of repairability.",
         "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
         "published": "Fri, 25 Dec 2026 11:00:28 +0000",
-        "collected_at": "2026-12-28T12:09:09.184874+00:00"
+        "collected_at": "2026-12-29T11:29:18.509028+00:00"
     },
     {
         "id": "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
@@ -519,7 +573,7 @@
         "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's <em>Underdogs</em>",
         "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
         "published": "Thu, 24 Dec 2026 18:44:38 +0000",
-        "collected_at": "2026-12-28T12:09:09.184879+00:00"
+        "collected_at": "2026-12-29T11:29:18.509034+00:00"
     },
     {
         "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
@@ -528,7 +582,7 @@
         "summary": "Watching Earth from spacecraft to understand what living planets look like.",
         "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
         "published": "Thu, 24 Dec 2026 15:00:23 +0000",
-        "collected_at": "2026-12-28T12:09:09.184883+00:00"
+        "collected_at": "2026-12-29T11:29:18.509039+00:00"
     },
     {
         "id": "b674bae6cf69338374d45eb9b74adc015093373b8510b1341176cc6259f75fc4",
@@ -537,7 +591,7 @@
         "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
         "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
         "published": "Thu, 24 Dec 2026 13:00:41 +0000",
-        "collected_at": "2026-12-28T12:09:09.184887+00:00"
+        "collected_at": "2026-12-29T11:29:18.509045+00:00"
     },
     {
         "id": "771bc689e3390b821d3b1244678c0f24de13ffb9bfd6838f50f3864b106838a2",
@@ -546,7 +600,7 @@
         "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
         "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
         "published": "Thu, 24 Dec 2026 12:00:10 +0000",
-        "collected_at": "2026-12-28T12:09:09.184891+00:00"
+        "collected_at": "2026-12-29T11:29:18.509051+00:00"
     },
     {
         "id": "75f7637f734c045432474c3baa3deeb2023285db0fccbd5c14d54d96a3e9ae38",
@@ -555,7 +609,7 @@
         "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
         "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
         "published": "Wed, 23 Dec 2026 23:10:59 +0000",
-        "collected_at": "2026-12-28T12:09:09.184894+00:00"
+        "collected_at": "2026-12-29T11:29:18.509056+00:00"
     },
     {
         "id": "48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
@@ -564,7 +618,7 @@
         "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
         "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
         "published": "Wed, 23 Dec 2026 21:00:50 +0000",
-        "collected_at": "2026-12-28T12:09:09.184898+00:00"
+        "collected_at": "2026-12-29T11:29:18.509061+00:00"
     },
     {
         "id": "00c25e07155cb8e23e8d601ae758ec1bc1c3f459b04f13607f4adca79837e639",
@@ -573,61 +627,61 @@
         "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
         "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
         "published": "Wed, 23 Dec 2026 19:00:10 +0000",
-        "collected_at": "2026-12-28T12:09:09.184902+00:00"
+        "collected_at": "2026-12-29T11:29:18.509077+00:00"
     },
     {
-        "id": "0c03e5f7c0aca42bceb1201dabd1c8bc13a0f494f373574bd6f6151c827ed886",
+        "id": "50bfb3efa26d49f89b30bf990eef78c8c7e96192697064b9288bfde6e963d716",
         "category": "Technology",
-        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-        "summary": "Without good prompts, AI writes too many words too quickly.",
-        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-        "published": "Wed, 23 Dec 2026 18:30:32 +0000",
-        "collected_at": "2026-12-28T12:09:09.184906+00:00"
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "published": "Mon, 28 Dec 2026 21:24:37 +0000",
+        "collected_at": "2026-12-29T11:29:18.556155+00:00"
     },
     {
-        "id": "a7021bb8f8f2d65bc569afdc0479734aab20d9272a79b01322db562ee9a415da",
+        "id": "7356eb991e7d2832bf8cb1753015ae5e6f6e58ce4f48c2bcf4a72f6eac3716c7",
         "category": "Technology",
-        "title": "Hundreds of papers include randomly generated data",
-        "summary": "Only a subset of cases present the random data as genuine, though.",
-        "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-        "published": "Wed, 23 Dec 2026 17:50:51 +0000",
-        "collected_at": "2026-12-28T12:09:09.184910+00:00"
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "published": "Mon, 28 Dec 2026 19:41:10 +0000",
+        "collected_at": "2026-12-29T11:29:18.556171+00:00"
     },
     {
-        "id": "f3dfeb78785951eb6d0c7e08fcfc747065edfb56276b4eb37850e6d1109eb89e",
+        "id": "abf52307807800cb40290f9c6122472fd495e5aaf9ff293c08270c3a24879391",
         "category": "Technology",
-        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-        "published": "Wed, 23 Dec 2026 17:22:03 +0000",
-        "collected_at": "2026-12-28T12:09:09.184914+00:00"
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "published": "Mon, 28 Dec 2026 19:08:14 +0000",
+        "collected_at": "2026-12-29T11:29:18.556176+00:00"
     },
     {
-        "id": "6cb7df4943869e6cd080722353b5e03a4f0f7390f7204f8ec02f803e66245455",
+        "id": "0ec5388c1ee11f971f6bf2d2a6c042ec79c9001a1c41b1cec82bcf401674eb35",
         "category": "Technology",
-        "title": "Roku's home screen is recommending Fox apps following acquisition",
-        "summary": "Users can opt out of recommendations.",
-        "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-        "published": "Wed, 23 Dec 2026 17:20:38 +0000",
-        "collected_at": "2026-12-28T12:09:09.184918+00:00"
+        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+        "published": "Mon, 28 Dec 2026 16:00:00 +0000",
+        "collected_at": "2026-12-29T11:29:18.556182+00:00"
     },
     {
-        "id": "427fda9871f4f408903be60da07b530f2f78659a25e4147f36f2775eecc06934",
+        "id": "752047f3aa227d57ae25b8a49e6248b7baba71d20af52a6352a6ea598725cbe6",
         "category": "Technology",
-        "title": "US AI regulations, from principles to (a lack of) actions",
-        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-        "published": "Wed, 23 Dec 2026 16:01:07 +0000",
-        "collected_at": "2026-12-28T12:09:09.184921+00:00"
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+        "published": "Mon, 28 Dec 2026 15:00:00 +0000",
+        "collected_at": "2026-12-29T11:29:18.556187+00:00"
     },
     {
-        "id": "de5f740acac3ef3d725765f0bb8217d5f05b2fdcd9d190afc523b3b48d0cb42c",
+        "id": "fbb16b555618382a742c8618daeeeaee494ca0145a36ec80faf4fa37b7d6b145",
         "category": "Technology",
-        "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-        "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-        "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-        "published": "Wed, 23 Dec 2026 15:34:47 +0000",
-        "collected_at": "2026-12-28T12:09:09.184925+00:00"
+        "title": "Energy storage had a big 2026. Its future looks even brighter.",
+        "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+        "published": "Mon, 28 Dec 2026 14:04:00 +0000",
+        "collected_at": "2026-12-29T11:29:18.556191+00:00"
     },
     {
         "id": "baca907b5c0b7f923175c63f38a6a901462e4e642c8648b47c1fd6f3da382d52",
@@ -636,7 +690,7 @@
         "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
         "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
         "published": "Sun, 27 Dec 2026 22:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255207+00:00"
+        "collected_at": "2026-12-29T11:29:18.556203+00:00"
     },
     {
         "id": "b3b66062fe7c8afcd96f5bda516d4b7a486521c71de6761027086722a9c255d1",
@@ -645,69 +699,15 @@
         "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
         "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
         "published": "Sun, 27 Dec 2026 20:46:37 +0000",
-        "collected_at": "2026-12-28T12:09:09.255218+00:00"
+        "collected_at": "2026-12-29T11:29:18.556208+00:00"
     },
     {
         "id": "453f653d636630a75f00bd8a3b4c656b16b048d6dcd1572fa6697a8889caf113",
         "category": "Technology",
         "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
         "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
         "published": "Sun, 27 Dec 2026 17:18:49 +0000",
-        "collected_at": "2026-12-28T12:09:09.255224+00:00"
-    },
-    {
-        "id": "b6ab64d56fba4e555fc2c1a56cbd5e71c54960e984341fc2d7df72f0e8df5b94",
-        "category": "Technology",
-        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-        "published": "Sun, 27 Dec 2026 16:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255230+00:00"
-    },
-    {
-        "id": "5a351ea61ba7b8cdacf051e6ae628082c38003e9a9c53d4188b5999615d0421d",
-        "category": "Technology",
-        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-        "published": "Sun, 27 Dec 2026 15:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255233+00:00"
-    },
-    {
-        "id": "131fe978206c956e6acd42d6d5f46f682ecb14afbd94a7552fe2ad372dc838f9",
-        "category": "Technology",
-        "title": "It’s a tough time for influencers",
-        "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-        "published": "Sat, 26 Dec 2026 20:56:38 +0000",
-        "collected_at": "2026-12-28T12:09:09.255238+00:00"
-    },
-    {
-        "id": "5ba86e302597d28f44580d495d46212e8ae66e77c8eca7950c6cef85df65543e",
-        "category": "Technology",
-        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-        "published": "Sat, 26 Dec 2026 16:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255247+00:00"
-    },
-    {
-        "id": "c03fc58929f7997f78129db17b229e7c9634c37b0c1406c4f559bd4bee70b31d",
-        "category": "Technology",
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-        "published": "Sat, 26 Dec 2026 15:00:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255252+00:00"
-    },
-    {
-        "id": "64893b38136b1b11123945f40c8b72a6465cbd36c0157db565b5752998fd85a3",
-        "category": "Technology",
-        "title": "A look back at the European unicorns of 2026",
-        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-        "published": "Fri, 25 Dec 2026 23:45:00 +0000",
-        "collected_at": "2026-12-28T12:09:09.255255+00:00"
+        "collected_at": "2026-12-29T11:29:18.556215+00:00"
     }
 ]
