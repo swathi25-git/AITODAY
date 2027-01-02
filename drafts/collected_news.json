@@ -1,12 +1,21 @@
 [
     {
+        "id": "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
+        "category": "Artificial Intelligence",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+        "collected_at": "2027-01-02T10:42:39.198458+00:00"
+    },
+    {
         "id": "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
         "category": "Artificial Intelligence",
         "title": "AI is coming up with math that even experts find strange",
         "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
         "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
         "published": "Thu, 31 Dec 2026 19:27:58 +0000",
-        "collected_at": "2027-01-01T11:40:27.636069+00:00"
+        "collected_at": "2027-01-02T10:42:39.198470+00:00"
     },
     {
         "id": "6d27551caca933060fb2715dc794714e8e81592c30cac19d080c3badc809f6d8",
@@ -15,7 +24,7 @@
         "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
         "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
         "published": "Thu, 31 Dec 2026 18:30:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636088+00:00"
+        "collected_at": "2027-01-02T10:42:39.198474+00:00"
     },
     {
         "id": "abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed",
@@ -24,7 +33,7 @@
         "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
         "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
         "published": "Wed, 30 Dec 2026 15:27:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636094+00:00"
+        "collected_at": "2027-01-02T10:42:39.198477+00:00"
     },
     {
         "id": "6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0",
@@ -33,7 +42,7 @@
         "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
         "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
         "published": "Wed, 30 Dec 2026 00:02:26 +0000",
-        "collected_at": "2027-01-01T11:40:27.636099+00:00"
+        "collected_at": "2027-01-02T10:42:39.198480+00:00"
     },
     {
         "id": "2db4cf3b9fa8c8377e1099a4f2a6105625429cbb44905360e5f4c576a269316b",
@@ -42,7 +51,7 @@
         "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
         "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
         "published": "Tue, 29 Dec 2026 23:23:56 +0000",
-        "collected_at": "2027-01-01T11:40:27.636103+00:00"
+        "collected_at": "2027-01-02T10:42:39.198483+00:00"
     },
     {
         "id": "aedbdae572fdea415c625892af18eb270b34b8789978effc06e2b0ac158dee19",
@@ -51,7 +60,7 @@
         "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
         "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         "published": "Tue, 29 Dec 2026 20:15:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636107+00:00"
+        "collected_at": "2027-01-02T10:42:39.198485+00:00"
     },
     {
         "id": "21022bb6a336fa501dc3e5e0e3c92305cb0fe9d395a8d9a5d7d11f775b7535df",
@@ -60,7 +69,7 @@
         "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
         "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "published": "Tue, 29 Dec 2026 16:05:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636111+00:00"
+        "collected_at": "2027-01-02T10:42:39.198492+00:00"
     },
     {
         "id": "9029bbdd3760f7fef05a30e1eb93b9fa8432ae4b44833ef3309f03f1e5bda6c2",
@@ -69,7 +78,7 @@
         "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
         "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
         "published": "Tue, 29 Dec 2026 15:45:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636118+00:00"
+        "collected_at": "2027-01-02T10:42:39.198495+00:00"
     },
     {
         "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
@@ -78,7 +87,7 @@
         "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
         "published": "Mon, 28 Dec 2026 22:30:28 +0000",
-        "collected_at": "2027-01-01T11:40:27.636123+00:00"
+        "collected_at": "2027-01-02T10:42:39.198498+00:00"
     },
     {
         "id": "018aafb49a16e42e3851c20580c3e0d1f3063cb51e1ac161518102506086f3c0",
@@ -87,7 +96,7 @@
         "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
         "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
         "published": "Mon, 28 Dec 2026 21:27:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636128+00:00"
+        "collected_at": "2027-01-02T10:42:39.198500+00:00"
     },
     {
         "id": "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471",
@@ -96,7 +105,7 @@
         "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
         "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "published": "Mon, 28 Dec 2026 20:33:01 +0000",
-        "collected_at": "2027-01-01T11:40:27.636132+00:00"
+        "collected_at": "2027-01-02T10:42:39.198503+00:00"
     },
     {
         "id": "30bce7bad3c21c42ea7ddfe1de275ccb60c7ad5f6975a87ab9c9876a31493b50",
@@ -105,7 +114,7 @@
         "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
         "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
         "published": "Sun, 27 Dec 2026 22:15:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636136+00:00"
+        "collected_at": "2027-01-02T10:42:39.198505+00:00"
     },
     {
         "id": "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88",
@@ -114,7 +123,7 @@
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "published": "Sun, 27 Dec 2026 19:32:22 +0000",
-        "collected_at": "2027-01-01T11:40:27.636140+00:00"
+        "collected_at": "2027-01-02T10:42:39.198508+00:00"
     },
     {
         "id": "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53",
@@ -123,16 +132,7 @@
         "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
         "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
         "published": "Sun, 27 Dec 2026 17:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.636144+00:00"
-    },
-    {
-        "id": "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca",
-        "category": "Artificial Intelligence",
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "published": "Sat, 26 Dec 2026 21:30:32 +0000",
-        "collected_at": "2027-01-01T11:40:27.636147+00:00"
+        "collected_at": "2027-01-02T10:42:39.198510+00:00"
     },
     {
         "id": "a3112adc697f3dc71e542b8724f1d9db27b95c90afa396905ed814495dee993a",
@@ -141,7 +141,7 @@
         "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#8230;",
         "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
         "published": "Fri, 01 Jan 2027 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876006+00:00"
+        "collected_at": "2027-01-02T10:42:39.315669+00:00"
     },
     {
         "id": "3be0fbc4d3827562f73ee2e167a9a73cf971fd649d0315256c13c4bd2f422d17",
@@ -150,7 +150,7 @@
         "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
         "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
         "published": "Thu, 31 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876022+00:00"
+        "collected_at": "2027-01-02T10:42:39.315678+00:00"
     },
     {
         "id": "9d115d4bddf3915466e28225e69eab134de60eb2f34d5205ef5a1161b35ccc88",
@@ -159,7 +159,7 @@
         "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
         "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
         "published": "Wed, 30 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876027+00:00"
+        "collected_at": "2027-01-02T10:42:39.315681+00:00"
     },
     {
         "id": "d71fd2ebd06b7d1285d4dba87cce9df3d4d2dcd10ec19666ff566ec3634b405c",
@@ -168,7 +168,7 @@
         "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
         "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
         "published": "Wed, 30 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876033+00:00"
+        "collected_at": "2027-01-02T10:42:39.315685+00:00"
     },
     {
         "id": "df3ff98473c97ac1b95cf7cc7a7c717242129d22b11d2d0dbd0b0e56ad451c53",
@@ -177,7 +177,7 @@
         "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
         "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
         "published": "Wed, 30 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876037+00:00"
+        "collected_at": "2027-01-02T10:42:39.315688+00:00"
     },
     {
         "id": "db2e38410652bdab2a303e5d287f701556c3f7deaafec84636cda1cdf0ff837d",
@@ -186,7 +186,7 @@
         "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
         "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
         "published": "Tue, 29 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876041+00:00"
+        "collected_at": "2027-01-02T10:42:39.315690+00:00"
     },
     {
         "id": "97c8a3f9b57abad4513c4ab594d836a38472457f1f5dc7c42b844aab09d128eb",
@@ -195,7 +195,7 @@
         "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
         "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
         "published": "Tue, 29 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876045+00:00"
+        "collected_at": "2027-01-02T10:42:39.315693+00:00"
     },
     {
         "id": "ee44b62c8b76728e7424e33debf5aee9cf22583b98bcc24b22a127c30b2695cc",
@@ -204,7 +204,7 @@
         "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
         "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
         "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876048+00:00"
+        "collected_at": "2027-01-02T10:42:39.315695+00:00"
     },
     {
         "id": "ca3c38cd6900152450409c0acae84ad0ae866984429a3be61adf2b4764acb81e",
@@ -213,7 +213,7 @@
         "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
         "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
         "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876052+00:00"
+        "collected_at": "2027-01-02T10:42:39.315697+00:00"
     },
     {
         "id": "85c48f5412e0ee23b3ddf00a1ff4eb7e4efb2ffca05582638ae8f8b83e0fbc87",
@@ -222,7 +222,16 @@
         "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
         "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
         "published": "Fri, 25 Dec 2026 10:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:27.876055+00:00"
+        "collected_at": "2027-01-02T10:42:39.315700+00:00"
+    },
+    {
+        "id": "139acd1180ef1a2e4efb63c30caac7dd5cc96e624ba6e5ae1a8414a4c1311b50",
+        "category": "Cybersecurity",
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.\n\nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.\n\nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+        "collected_at": "2027-01-02T10:42:39.568448+00:00"
     },
     {
         "id": "f70d61ed017db5a848fbb191ec5b977109cb2392b47f5a0205372cfb6a08e9aa",
@@ -231,7 +240,7 @@
         "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
         "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
         "published": "Fri, 01 Jan 2027 17:00:00 +0530",
-        "collected_at": "2027-01-01T11:40:28.123335+00:00"
+        "collected_at": "2027-01-02T10:42:39.568458+00:00"
     },
     {
         "id": "11c38d95ae146e62bf03fd87b8c0e457668c2587ca36b76086950bfbb0d0136d",
@@ -240,7 +249,7 @@
         "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.\n\nThe cybersecurity company blamed the incident on an internal red team exercise and",
         "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
         "published": "Fri, 01 Jan 2027 16:50:28 +0530",
-        "collected_at": "2027-01-01T11:40:28.123349+00:00"
+        "collected_at": "2027-01-02T10:42:39.568461+00:00"
     },
     {
         "id": "2af8dee2903e13a362027a4892a07a76c469437e8b59e3f791004827e7926469",
@@ -249,7 +258,7 @@
         "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n\"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
         "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
         "published": "Fri, 01 Jan 2027 16:02:44 +0530",
-        "collected_at": "2027-01-01T11:40:28.123354+00:00"
+        "collected_at": "2027-01-02T10:42:39.568464+00:00"
     },
     {
         "id": "98d3e29258be9eeca9306fe49eba81ab746751f8ca8280063c5da0e7a127d51e",
@@ -258,7 +267,7 @@
         "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
         "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
         "published": "Fri, 01 Jan 2027 12:32:29 +0530",
-        "collected_at": "2027-01-01T11:40:28.123358+00:00"
+        "collected_at": "2027-01-02T10:42:39.568467+00:00"
     },
     {
         "id": "64e59c38ea92d225e626bc76f0fd053e323d09eacd1f249b08f17bbc5863299c",
@@ -267,7 +276,7 @@
         "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
         "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
         "published": "Fri, 01 Jan 2027 12:24:38 +0530",
-        "collected_at": "2027-01-01T11:40:28.123362+00:00"
+        "collected_at": "2027-01-02T10:42:39.568469+00:00"
     },
     {
         "id": "be7ca6734dad1b28f0ac76fe1de7558b3abb61268154743937dec2170d3f42db",
@@ -276,7 +285,7 @@
         "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.\n\nThe agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.\n\n\"",
         "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
         "published": "Fri, 01 Jan 2027 11:17:13 +0530",
-        "collected_at": "2027-01-01T11:40:28.123366+00:00"
+        "collected_at": "2027-01-02T10:42:39.568472+00:00"
     },
     {
         "id": "466411540763a744c4f829c43c1479f5fb76e0096e46fdb7cd919ef8f077d27b",
@@ -285,7 +294,7 @@
         "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.\n\nAI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
         "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
         "published": "Fri, 01 Jan 2027 07:33:26 +0530",
-        "collected_at": "2027-01-01T11:40:28.123369+00:00"
+        "collected_at": "2027-01-02T10:42:39.568474+00:00"
     },
     {
         "id": "dfc2bca2489a669a86071044631049bd31dd6b0770d113e42b68b94b1401d14f",
@@ -294,7 +303,7 @@
         "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
         "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
         "published": "Thu, 31 Dec 2026 20:47:26 +0530",
-        "collected_at": "2027-01-01T11:40:28.123372+00:00"
+        "collected_at": "2027-01-02T10:42:39.568477+00:00"
     },
     {
         "id": "03d57a6186f15125a605129e785d5a42d67347e730e8105cb9be33c5b56a53cb",
@@ -303,7 +312,7 @@
         "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
         "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
         "published": "Thu, 31 Dec 2026 17:24:01 +0530",
-        "collected_at": "2027-01-01T11:40:28.123377+00:00"
+        "collected_at": "2027-01-02T10:42:39.568480+00:00"
     },
     {
         "id": "561b229bfefdece7c63497b574c3b45455f7f991f9bd46a3f791c441e6941198",
@@ -312,7 +321,7 @@
         "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
         "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
         "published": "Thu, 31 Dec 2026 14:21:31 +0530",
-        "collected_at": "2027-01-01T11:40:28.123380+00:00"
+        "collected_at": "2027-01-02T10:42:39.568482+00:00"
     },
     {
         "id": "31ef4a9a04c132ab2b2711db07b8d3d85d16c9401f36cb407713a41b5f1f09bb",
@@ -321,7 +330,7 @@
         "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
         "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
         "published": "Thu, 31 Dec 2026 14:18:35 +0530",
-        "collected_at": "2027-01-01T11:40:28.123384+00:00"
+        "collected_at": "2027-01-02T10:42:39.568484+00:00"
     },
     {
         "id": "1bbd46d3c8145f3f81534187ed603c9f525b7880a65f9d008478b2162a0ab02a",
@@ -330,7 +339,7 @@
         "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
         "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
         "published": "Thu, 31 Dec 2026 14:04:19 +0530",
-        "collected_at": "2027-01-01T11:40:28.123387+00:00"
+        "collected_at": "2027-01-02T10:42:39.568487+00:00"
     },
     {
         "id": "153918d6176a89fe97497bc097bc87f9bb77ae66470953e7d2b9a1c4608e90d8",
@@ -339,7 +348,7 @@
         "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.\n\nDeprecation means the agency now advises moving off the two",
         "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
         "published": "Thu, 31 Dec 2026 07:47:50 +0530",
-        "collected_at": "2027-01-01T11:40:28.123391+00:00"
+        "collected_at": "2027-01-02T10:42:39.568489+00:00"
     },
     {
         "id": "04d40ad366e0b0aff18e07a45f244c2f804cba51584a3db361e1d469bc07cff7",
@@ -348,16 +357,16 @@
         "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
         "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
         "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-        "collected_at": "2027-01-01T11:40:28.123394+00:00"
+        "collected_at": "2027-01-02T10:42:39.568491+00:00"
     },
     {
-        "id": "2dc73d200a53e785bea4799027332f988c0296471d709b05cbe7e06e0113c0b2",
+        "id": "96c37ed15d188963116b420eaf5ff029c90d6716b8b8e52a97795ae15198bf48",
         "category": "Cybersecurity",
-        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-        "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-        "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-        "published": "Thu, 31 Dec 2026 06:44:13 +0530",
-        "collected_at": "2027-01-01T11:40:28.123398+00:00"
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+        "collected_at": "2027-01-02T10:42:39.647469+00:00"
     },
     {
         "id": "5fa0e04f46aef0cdaba48c2eeb6ce83192dfac554064a30682aa19100a0f766f",
@@ -366,7 +375,7 @@
         "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
         "published": "Thu, 31 Dec 2026 15:56:54 -0500",
-        "collected_at": "2027-01-01T11:40:28.208146+00:00"
+        "collected_at": "2027-01-02T10:42:39.647480+00:00"
     },
     {
         "id": "58c9aaacdb16caa325b2a100b39049b02e058f316d0ac86edc6c1cab95c45414",
@@ -375,7 +384,7 @@
         "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
         "published": "Thu, 31 Dec 2026 11:14:11 -0500",
-        "collected_at": "2027-01-01T11:40:28.208160+00:00"
+        "collected_at": "2027-01-02T10:42:39.647483+00:00"
     },
     {
         "id": "58bff2b7022783af726e60b9ea6173daff0ff227d6408c4141d9eaaaaf25fe8c",
@@ -384,7 +393,7 @@
         "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
         "published": "Thu, 31 Dec 2026 10:49:47 -0500",
-        "collected_at": "2027-01-01T11:40:28.208164+00:00"
+        "collected_at": "2027-01-02T10:42:39.647486+00:00"
     },
     {
         "id": "016367f8df8f297f514beabfc833aecce91d2ea7b4b02d79022ca30a4bb934e3",
@@ -393,7 +402,7 @@
         "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
         "published": "Thu, 31 Dec 2026 09:45:30 -0500",
-        "collected_at": "2027-01-01T11:40:28.208169+00:00"
+        "collected_at": "2027-01-02T10:42:39.647488+00:00"
     },
     {
         "id": "16068588fa302a3db17c830937756a6ef48cbaa6c8084aa257086988be4ddb0f",
@@ -402,7 +411,7 @@
         "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
         "published": "Thu, 31 Dec 2026 03:15:23 -0500",
-        "collected_at": "2027-01-01T11:40:28.208173+00:00"
+        "collected_at": "2027-01-02T10:42:39.647491+00:00"
     },
     {
         "id": "3fee2b81669429e6ae3d6ad8d7180f62fc2ce91e34b8a667ca5188ab7b3d78d5",
@@ -411,7 +420,7 @@
         "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
         "published": "Wed, 30 Dec 2026 17:47:28 -0500",
-        "collected_at": "2027-01-01T11:40:28.208176+00:00"
+        "collected_at": "2027-01-02T10:42:39.647493+00:00"
     },
     {
         "id": "629a24309f39db1d19bbe9ac9c66044116067c95860e969b4d33bf4bfce50565",
@@ -420,7 +429,7 @@
         "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
         "published": "Wed, 30 Dec 2026 11:31:42 -0500",
-        "collected_at": "2027-01-01T11:40:28.208180+00:00"
+        "collected_at": "2027-01-02T10:42:39.647496+00:00"
     },
     {
         "id": "57c79ee1ef3be58aa47d96360edb7b0a34bb79735484f395f5e21d2c1b828242",
@@ -429,16 +438,16 @@
         "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
         "published": "Wed, 30 Dec 2026 10:26:18 -0500",
-        "collected_at": "2027-01-01T11:40:28.208184+00:00"
+        "collected_at": "2027-01-02T10:42:39.647499+00:00"
     },
     {
         "id": "051b920a557d2ddd9232855e8afd88f15bcb48f5dd9aee683e2e2435f0ee2756",
         "category": "Cybersecurity",
         "title": "Apache Software Foundation discloses breach, resets credentials",
-        "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+        "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
         "published": "Wed, 30 Dec 2026 08:58:29 -0500",
-        "collected_at": "2027-01-01T11:40:28.208187+00:00"
+        "collected_at": "2027-01-02T10:42:39.647502+00:00"
     },
     {
         "id": "786c14349dc73b39c7f5eb859a7857877a4937fed5d56309e75fa914a768f544",
@@ -447,7 +456,7 @@
         "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
         "published": "Wed, 30 Dec 2026 08:10:18 -0500",
-        "collected_at": "2027-01-01T11:40:28.208191+00:00"
+        "collected_at": "2027-01-02T10:42:39.647504+00:00"
     },
     {
         "id": "3adb4cae8fc3e5631508ab3e15a6c84a10abf3b444f0a4cb83ce1a5d8663a5d1",
@@ -456,7 +465,7 @@
         "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
         "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
         "published": "Wed, 30 Dec 2026 07:51:52 -0500",
-        "collected_at": "2027-01-01T11:40:28.208194+00:00"
+        "collected_at": "2027-01-02T10:42:39.647507+00:00"
     },
     {
         "id": "e302be09ecac19b06e7d8f6ac35d7942a6a8de30c69b23c9c3b240a650daa830",
@@ -465,7 +474,7 @@
         "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
         "published": "Wed, 30 Dec 2026 04:16:32 -0500",
-        "collected_at": "2027-01-01T11:40:28.208198+00:00"
+        "collected_at": "2027-01-02T10:42:39.647509+00:00"
     },
     {
         "id": "587a6d821979789c22b5b399fc95defa11f93797f395527f3318c82be896a875",
@@ -474,7 +483,7 @@
         "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
         "published": "Wed, 30 Dec 2026 03:14:11 -0500",
-        "collected_at": "2027-01-01T11:40:28.208201+00:00"
+        "collected_at": "2027-01-02T10:42:39.647512+00:00"
     },
     {
         "id": "4366badecf792280f1365e62063acba13fb74351a6b8b5adee54a492a2844ce7",
@@ -483,16 +492,61 @@
         "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
         "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
         "published": "Tue, 29 Dec 2026 15:36:45 -0500",
-        "collected_at": "2027-01-01T11:40:28.208204+00:00"
+        "collected_at": "2027-01-02T10:42:39.647514+00:00"
     },
     {
-        "id": "eaf74871c5d0baa0cae30746b0b400a718c199e31d7422a58ee1235c3eaaafdd",
-        "category": "Cybersecurity",
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "published": "Tue, 29 Dec 2026 14:17:32 -0500",
-        "collected_at": "2027-01-01T11:40:28.208208+00:00"
+        "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
+        "category": "Technology",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+        "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "published": "Fri, 01 Jan 2027 19:01:50 +0000",
+        "collected_at": "2027-01-02T10:42:39.757534+00:00"
+    },
+    {
+        "id": "4f8e4f7bf4bd086e6e53a4ff753427b8faf828ed762297fd520d1b47f319748b",
+        "category": "Technology",
+        "title": "Bacterial debris can reset cells' internal clocks",
+        "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+        "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+        "published": "Fri, 01 Jan 2027 17:01:02 +0000",
+        "collected_at": "2027-01-02T10:42:39.757543+00:00"
+    },
+    {
+        "id": "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
+        "category": "Technology",
+        "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+        "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+        "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+        "published": "Fri, 01 Jan 2027 16:21:15 +0000",
+        "collected_at": "2027-01-02T10:42:39.757546+00:00"
+    },
+    {
+        "id": "c661db02f408c7a173c8ac937db06e2825304926c62af56fc6f31858ff4f30cb",
+        "category": "Technology",
+        "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+        "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+        "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+        "published": "Fri, 01 Jan 2027 14:11:07 +0000",
+        "collected_at": "2027-01-02T10:42:39.757549+00:00"
+    },
+    {
+        "id": "64cff4f5d0de3b2e0b742eefb4f25e4cdcd1eef03ae0059f09594e4f5a1e82aa",
+        "category": "Technology",
+        "title": "Strange prehistoric squid was the chunkiest of its kind",
+        "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+        "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+        "published": "Fri, 01 Jan 2027 13:00:00 +0000",
+        "collected_at": "2027-01-02T10:42:39.757551+00:00"
+    },
+    {
+        "id": "edf7b9567d1f174029369a49a6646002b2581d392ca08866d54499fdaf508227",
+        "category": "Technology",
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "published": "Fri, 01 Jan 2027 12:00:59 +0000",
+        "collected_at": "2027-01-02T10:42:39.757554+00:00"
     },
     {
         "id": "697064f7e36e1e377d40ec7717712b16f23d4b5feac193b7cf5195aa01f99113",
@@ -501,7 +555,7 @@
         "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
         "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
         "published": "Thu, 31 Dec 2026 13:00:55 +0000",
-        "collected_at": "2027-01-01T11:40:28.352171+00:00"
+        "collected_at": "2027-01-02T10:42:39.757557+00:00"
     },
     {
         "id": "2d49ece9193f64c555aa679fab593bd72eef78e06e7789ff787fe3b430ec2266",
@@ -510,7 +564,7 @@
         "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
         "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
         "published": "Thu, 31 Dec 2026 12:00:03 +0000",
-        "collected_at": "2027-01-01T11:40:28.352184+00:00"
+        "collected_at": "2027-01-02T10:42:39.757559+00:00"
     },
     {
         "id": "4eaa315f1edc2f78f4c1a55e002d952d72b4ed973ff7f8c403723e50025c0d06",
@@ -519,7 +573,7 @@
         "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
         "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
         "published": "Wed, 30 Dec 2026 21:07:58 +0000",
-        "collected_at": "2027-01-01T11:40:28.352189+00:00"
+        "collected_at": "2027-01-02T10:42:39.757562+00:00"
     },
     {
         "id": "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
@@ -528,7 +582,7 @@
         "summary": "The administration's approach to science is even more confused than it needs to be.",
         "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
         "published": "Wed, 30 Dec 2026 20:12:33 +0000",
-        "collected_at": "2027-01-01T11:40:28.352194+00:00"
+        "collected_at": "2027-01-02T10:42:39.757564+00:00"
     },
     {
         "id": "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
@@ -537,7 +591,7 @@
         "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
         "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
         "published": "Wed, 30 Dec 2026 13:00:27 +0000",
-        "collected_at": "2027-01-01T11:40:28.352198+00:00"
+        "collected_at": "2027-01-02T10:42:39.757567+00:00"
     },
     {
         "id": "da75935d44115504efcc6accd04dbce43aa5a7a7eb213c3d2e6f91b1e7cbffd9",
@@ -546,7 +600,7 @@
         "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
         "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
         "published": "Wed, 30 Dec 2026 12:00:04 +0000",
-        "collected_at": "2027-01-01T11:40:28.352203+00:00"
+        "collected_at": "2027-01-02T10:42:39.757570+00:00"
     },
     {
         "id": "27fc28df53624caf404ec1fc7bfd283c05a8988e856969bbb482e64bd01a72e8",
@@ -555,7 +609,7 @@
         "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
         "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
         "published": "Tue, 29 Dec 2026 20:41:40 +0000",
-        "collected_at": "2027-01-01T11:40:28.352207+00:00"
+        "collected_at": "2027-01-02T10:42:39.757572+00:00"
     },
     {
         "id": "c72f9d0df8ea6cc2ebbc65c94ef4b40d83fedb60354e0990caee2c4bdc5a514c",
@@ -564,7 +618,7 @@
         "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
         "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
         "published": "Tue, 29 Dec 2026 18:10:01 +0000",
-        "collected_at": "2027-01-01T11:40:28.352211+00:00"
+        "collected_at": "2027-01-02T10:42:39.757575+00:00"
     },
     {
         "id": "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126",
@@ -573,61 +627,16 @@
         "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
         "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
         "published": "Tue, 29 Dec 2026 13:00:18 +0000",
-        "collected_at": "2027-01-01T11:40:28.352215+00:00"
+        "collected_at": "2027-01-02T10:42:39.757577+00:00"
     },
     {
-        "id": "197790bfb527e37fb06de874cec59df971096f93244ebb478237bed3fa96b175",
+        "id": "a9f1d83cf9360d798693a06e6480109ed768d55e4ac995aa9955a6686e9e882f",
         "category": "Technology",
-        "title": "Film Technica: Our top picks for the best films of 2026",
-        "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-        "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-        "published": "Tue, 29 Dec 2026 12:00:15 +0000",
-        "collected_at": "2027-01-01T11:40:28.352219+00:00"
-    },
-    {
-        "id": "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
-        "category": "Technology",
-        "title": "Trump's attempts to prop up coal aren't working",
-        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-        "published": "Mon, 28 Dec 2026 21:06:04 +0000",
-        "collected_at": "2027-01-01T11:40:28.352224+00:00"
-    },
-    {
-        "id": "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
-        "category": "Technology",
-        "title": "Scientists turned fish cells into lasers",
-        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-        "published": "Mon, 28 Dec 2026 19:35:02 +0000",
-        "collected_at": "2027-01-01T11:40:28.352228+00:00"
-    },
-    {
-        "id": "03a243751a206fe90f2ce22b3ed54b0df308e01cc81d55b724c8d7ac770e8dc7",
-        "category": "Technology",
-        "title": "Why zombie-ant corpses linger longer",
-        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-        "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-        "published": "Mon, 28 Dec 2026 17:05:07 +0000",
-        "collected_at": "2027-01-01T11:40:28.352232+00:00"
-    },
-    {
-        "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
-        "category": "Technology",
-        "title": "Big scientific publisher down for five days due to cybersecurity incident",
-        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-        "published": "Mon, 28 Dec 2026 15:13:05 +0000",
-        "collected_at": "2027-01-01T11:40:28.352235+00:00"
-    },
-    {
-        "id": "341679192bd1b8ebb838341a4435180d696d89a443bce41f17317befe22e08ea",
-        "category": "Technology",
-        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-        "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-        "published": "Mon, 28 Dec 2026 14:00:34 +0000",
-        "collected_at": "2027-01-01T11:40:28.352239+00:00"
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "published": "Fri, 01 Jan 2027 17:00:00 +0000",
+        "collected_at": "2027-01-02T10:42:39.806727+00:00"
     },
     {
         "id": "3f56bb3a047586031732dfb1a7c30e1222030ce93f391dedc169159e85611948",
@@ -636,7 +645,7 @@
         "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
         "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
         "published": "Fri, 01 Jan 2027 00:27:13 +0000",
-        "collected_at": "2027-01-01T11:40:28.395137+00:00"
+        "collected_at": "2027-01-02T10:42:39.806734+00:00"
     },
     {
         "id": "ca50944221eb5571568ade0f95f2e7b7c199efe1fedb9a66c2e3b97e094ba3a6",
@@ -645,7 +654,7 @@
         "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
         "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
         "published": "Thu, 31 Dec 2026 18:13:23 +0000",
-        "collected_at": "2027-01-01T11:40:28.395155+00:00"
+        "collected_at": "2027-01-02T10:42:39.806739+00:00"
     },
     {
         "id": "789ba53d43d9107d8a3178d54e02a2bd06c05e4534b8d5152a303dd897426835",
@@ -654,7 +663,7 @@
         "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
         "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
         "published": "Thu, 31 Dec 2026 16:10:00 +0000",
-        "collected_at": "2027-01-01T11:40:28.395160+00:00"
+        "collected_at": "2027-01-02T10:42:39.806742+00:00"
     },
     {
         "id": "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01",
@@ -663,7 +672,7 @@
         "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
         "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
         "published": "Thu, 31 Dec 2026 16:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:28.395164+00:00"
+        "collected_at": "2027-01-02T10:42:39.806745+00:00"
     },
     {
         "id": "d67d72da1e035c40b8f6bac533c96df60c850a8a7575f98ebc37c2de762ece56",
@@ -672,7 +681,7 @@
         "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
         "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
         "published": "Wed, 30 Dec 2026 18:49:46 +0000",
-        "collected_at": "2027-01-01T11:40:28.395167+00:00"
+        "collected_at": "2027-01-02T10:42:39.806747+00:00"
     },
     {
         "id": "3ca67f596e0ba31678ed4523b33c9b2c825c617b59b7484b23b1b42ac26f1f65",
@@ -681,7 +690,7 @@
         "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
         "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
         "published": "Wed, 30 Dec 2026 17:05:00 +0000",
-        "collected_at": "2027-01-01T11:40:28.395171+00:00"
+        "collected_at": "2027-01-02T10:42:39.806752+00:00"
     },
     {
         "id": "7d03cb4f98bd95b8347aa7ad80b356347d8aa6484357b1f887889c2087462fb4",
@@ -690,7 +699,7 @@
         "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
         "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
         "published": "Wed, 30 Dec 2026 16:45:00 +0000",
-        "collected_at": "2027-01-01T11:40:28.395180+00:00"
+        "collected_at": "2027-01-02T10:42:39.806755+00:00"
     },
     {
         "id": "8fae897d2c03e4c0baa847f2fefa3c81e86c91a073a2e11b4487f8325b799403",
@@ -699,7 +708,7 @@
         "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
         "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
         "published": "Wed, 30 Dec 2026 15:43:18 +0000",
-        "collected_at": "2027-01-01T11:40:28.395184+00:00"
+        "collected_at": "2027-01-02T10:42:39.806757+00:00"
     },
     {
         "id": "8d63cb3f561577088edd696b3aaf2a03c0f54998297667801c7f452cdf233cea",
@@ -708,6 +717,6 @@
         "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
         "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
         "published": "Wed, 30 Dec 2026 15:00:00 +0000",
-        "collected_at": "2027-01-01T11:40:28.395189+00:00"
+        "collected_at": "2027-01-02T10:42:39.806760+00:00"
     }
 ]
